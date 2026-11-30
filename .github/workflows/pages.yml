@@ -1,0 +1,81 @@
+name: Publish Tanmiat website
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Get Pages settings
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Configure paths for this preview
+        env:
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          from pathlib import Path
+
+          base = os.environ["BASE_PATH"].rstrip("/")
+          config = Path("next.config.mjs")
+          text = config.read_text()
+          config.write_text(text.replace(
+              "export default config;",
+              "export default { ...config, basePath: " + json.dumps(base) + " };"
+          ))
+
+          for path in Path("app").rglob("*"):
+              if path.suffix not in {".tsx", ".css"} or path.name == "layout.tsx":
+                  continue
+              text = path.read_text()
+              text = text.replace("/assets/", base + "/assets/")
+              if path.suffix == ".tsx":
+                  text = re.sub(r"""(["'])/(?=(?:ar|en)/)""", lambda m: m[1] + base + "/", text)
+                  text = re.sub(r"""(["'])/\1(\s*\+)""", lambda m: m[1] + base + "/" + m[1] + m[2], text)
+              path.write_text(text)
+          PY
+
+      - run: npm ci
+      - run: npm run build
+
+      - name: Check both language pages
+        run: |
+          test -s out/ar/index.html
+          test -s out/en/index.html
+          test -s out/assets/logo.jpg
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy website
+        id: deployment
+        uses: actions/deploy-pages@v4
