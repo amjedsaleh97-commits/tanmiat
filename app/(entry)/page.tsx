@@ -5,5 +5,5 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://thth.ly')
 };
 export default function Entry() {
-  return <main className="bound block"><h1>تنميات الحياة</h1><p><a href="/ar/">الموقع العربي</a> · <a href="/en/" lang="en">English website</a></p></main>;
+return <main lang="ar" dir="rtl"><meta httpEquiv="refresh" content="0;url=./ar/" /><a href="./ar/">الدخول إلى الموقع العربي</a></main>;
 }
