@@ -1,0 +1,3722 @@
+[
+  {
+    "id": "5400",
+    "locale": "en",
+    "group": "company",
+    "title": "Company profile",
+    "url": "https://thth.ly/en/company-profile/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "Company profile"
+      },
+      {
+        "kind": "heading",
+        "text": "Tanmiyat Al-Hayat for Environmental Studies is a leading company in the field of environmental consulting and services, hazardous waste management, occupational safety and health, quality, testing, calibration and engineering inspection."
+      },
+      {
+        "kind": "item",
+        "text": "Conducting computer simulations of industrial units and evaluating environmental efficiency"
+      },
+      {
+        "kind": "item",
+        "text": "Pressure tests, hoses, pipes, tubes, valves and air tanks."
+      },
+      {
+        "kind": "item",
+        "text": "Microbiological tests and swabs"
+      },
+      {
+        "kind": "item",
+        "text": "Testing and studying heat distribution and clean rooms, and checking the efficiency of equipment and systems"
+      },
+      {
+        "kind": "item",
+        "text": "Consulting and qualification of quality systems"
+      },
+      {
+        "kind": "item",
+        "text": "Preparing an occupational health and safety guide and system"
+      },
+      {
+        "kind": "item",
+        "text": "Analysis, study and preparation of environmental records and records of hazardous materials and waste"
+      },
+      {
+        "kind": "item",
+        "text": "Training of cadres on environmental assessment and management processes."
+      },
+      {
+        "kind": "item",
+        "text": "Training and qualification in the areas of occupational safety and health, quality and environment."
+      },
+      {
+        "kind": "item",
+        "text": "Design, supervision and installation of firefighting and alarm systems."
+      },
+      {
+        "kind": "item",
+        "text": "Classification of hazardous areas and process safety"
+      },
+      {
+        "kind": "item",
+        "text": "Evaluation of the environmental performance of industrial enterprises"
+      },
+      {
+        "kind": "item",
+        "text": "Quantitative risk assessment"
+      },
+      {
+        "kind": "item",
+        "text": "risk assessment"
+      },
+      {
+        "kind": "item",
+        "text": "Evaluation of noise levels, radiation, luminous intensity, and thermal stress of the work environment within the various sites"
+      },
+      {
+        "kind": "item",
+        "text": "Environmental impact assessment studies"
+      },
+      {
+        "kind": "item",
+        "text": "Training courses on collecting and analyzing environmental samples of all kinds"
+      },
+      {
+        "kind": "item",
+        "text": "Operating licenses, technical files, environmental presentation, and civil protection files"
+      },
+      {
+        "kind": "item",
+        "text": "Life Development Company can assist in qualifying for ISO certification and training in accordance with international standards and the international ISO organization."
+      },
+      {
+        "kind": "item",
+        "text": "Measurement of emissions from industrial chimneys"
+      },
+      {
+        "kind": "item",
+        "text": "Measuring occupational health and exposure to work environment indicators"
+      },
+      {
+        "kind": "item",
+        "text": "outdoor air measurements"
+      },
+      {
+        "kind": "item",
+        "text": "Environmental measurements and monitoring (air - water - soil)"
+      },
+      {
+        "kind": "item",
+        "text": "Computer simulation of the spread of pollutants"
+      },
+      {
+        "kind": "item",
+        "text": "Energy and Carbon Impact Reviews"
+      },
+      {
+        "kind": "item",
+        "text": "Assistance in preparing and equipping environmental laboratories according to needs."
+      },
+      {
+        "kind": "item",
+        "text": "Surveying and measuring dust and asbestos"
+      },
+      {
+        "kind": "item",
+        "text": "Modeling air and noise pollutants"
+      },
+      {
+        "kind": "item",
+        "text": "Developing solutions, designing and supervising the implementation of industrial wastewater treatment plants."
+      }
+    ]
+  },
+  {
+    "id": "4035",
+    "locale": "ar",
+    "group": "company",
+    "title": "نبذة عن الشركة",
+    "url": "https://thth.ly/%d9%86%d8%a8%d8%b0%d8%a9-%d8%b9%d9%86-%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a9/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "نبذة عن الشركة"
+      },
+      {
+        "kind": "heading",
+        "text": "تعد شركة تنميات الحياة للدراسات البيئية شركة رائدة في مجال الاستشارات والخدمات البيئية وادارة المخلفات الخطرة والسلامة والصحة المهنية والجودة والاختبارات والمعايرة والتفتيش الهندسي."
+      },
+      {
+        "kind": "item",
+        "text": "اجراء عمليات المحاكاة الحاسوبية للوحدات الصناعية وتقييم الكفاءة البيئية"
+      },
+      {
+        "kind": "item",
+        "text": "اختبارات الضغوط والخراطيم والمواسير والانابيب والصمامات وتنكات الهواء."
+      },
+      {
+        "kind": "item",
+        "text": "الاختبارات والمسحات الميكروبيولجىة"
+      },
+      {
+        "kind": "item",
+        "text": "اختبارات ودراسة التوزيع الحراري والغرف النظيفة والتحقق من كفاءة المعدات والانظمة"
+      },
+      {
+        "kind": "item",
+        "text": "استشارات وتأهيل انظمة الجودة"
+      },
+      {
+        "kind": "item",
+        "text": "اعداد دليل ونظام السلامة والصحة المهنية"
+      },
+      {
+        "kind": "item",
+        "text": "تحليل ودراسة واعداد السجلات البيئيه وسجلات المواد والمخلفات الخطرة"
+      },
+      {
+        "kind": "item",
+        "text": "تدريب الكوادر على عمليات التقييم والإدارة البيئية."
+      },
+      {
+        "kind": "item",
+        "text": "التدريبات والتأهيل في مجالات السلامة والصحة المهنية والجودة والبيئة."
+      },
+      {
+        "kind": "item",
+        "text": "تصميم واشراف وتركيب انظمة الاطفاء والانذار."
+      },
+      {
+        "kind": "item",
+        "text": "تصنيف المناطق الخطرة وسلامة العمليات"
+      },
+      {
+        "kind": "item",
+        "text": "تقييم الأداء البيئي للمؤسسات الصناعية"
+      },
+      {
+        "kind": "item",
+        "text": "التقييم الكمي للمخاطر"
+      },
+      {
+        "kind": "item",
+        "text": "تقييم المخاطر"
+      },
+      {
+        "kind": "item",
+        "text": "تقييم مستويات الضوضاء والاشعاع وشدة الاستضاءة والوطأة الحرارية لبيئة العمل داخل المواقع المختلفة"
+      },
+      {
+        "kind": "item",
+        "text": "دراسات تقييم الاثر البيئى"
+      },
+      {
+        "kind": "item",
+        "text": "دورات تدريبية على تجميع وتحليل العينات البيئية بمختلف انواعها"
+      },
+      {
+        "kind": "item",
+        "text": "رخص التشغيل والملفات الفنية والعرض البيئي وملفات الحماية المدنية"
+      },
+      {
+        "kind": "item",
+        "text": "شركة تنميات الحياة يمكنها المساعدة في التأهيل للحصول على شهادة الايزو والتدريب طبقا للمواصفات الدولية ومنظمة الايزو العالمية."
+      },
+      {
+        "kind": "item",
+        "text": "قياس الانبعاثات من المداخن الصناعية"
+      },
+      {
+        "kind": "item",
+        "text": "قياس الصحه المهنيه والتعرض لمؤشرات بيئة العمل"
+      },
+      {
+        "kind": "item",
+        "text": "قياسات الهواء الخارجى"
+      },
+      {
+        "kind": "item",
+        "text": "القياسات والرصد البيئى( هواء – مياه- تربه)"
+      },
+      {
+        "kind": "item",
+        "text": "محاكاة انتشار الملوثات حاسوبيا"
+      },
+      {
+        "kind": "item",
+        "text": "مراجعات الطاقة واثر الكربون"
+      },
+      {
+        "kind": "item",
+        "text": "المساعدة في اعداد وتجهيز المختبرات البيئية وفقا للاحتياجات."
+      },
+      {
+        "kind": "item",
+        "text": "مسح وقياس الغبار والاسبستوس"
+      },
+      {
+        "kind": "item",
+        "text": "نمذجة ملوثات الهواء والضوضاء"
+      },
+      {
+        "kind": "item",
+        "text": "وضع الحلول والتصميم والاشراف على تنفيذ محطات معالجة الصرف الصناعي ومياه الصرف الصحي."
+      }
+    ]
+  },
+  {
+    "id": "3983",
+    "locale": "ar",
+    "group": "company",
+    "title": "ملفاتنا",
+    "url": "https://thth.ly/%d9%85%d9%84%d9%81%d8%a7%d8%aa%d9%86%d8%a7/",
+    "blocks": []
+  },
+  {
+    "id": "5261",
+    "locale": "en",
+    "group": "services",
+    "title": "Design and implementation of industrial wastewater treatment plants",
+    "url": "https://thth.ly/en/design-and-implementation-of-industrial-wastewater-treatment-plants/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "Design of industrial wastewater treatment plants"
+      },
+      {
+        "kind": "heading",
+        "text": "Our experts have the ability to complete designs in the field of industrial and sanitary sewage treatment in line with international standards set for such projects, as we choose the best methods and modern technologies to design treatment plants according to the type and quantities of waste, which makes our results distinctive, economical, and effectively conforms to relevant standards and laws."
+      },
+      {
+        "kind": "heading",
+        "text": "In this field, the Life Development Company does the following:"
+      },
+      {
+        "kind": "item",
+        "text": "Design and implementation of industrial waste treatment plants"
+      },
+      {
+        "kind": "item",
+        "text": "Supervising the implementation of industrial waste treatment plants"
+      },
+      {
+        "kind": "item",
+        "text": "Rehabilitation of industrial wastewater treatment plants Proposing appropriate solutions to the problems they are exposed to"
+      },
+      {
+        "kind": "heading",
+        "text": "Tanmiat El-hiate Company provides consultations, technical studies, design and implementation of water, sewage and industrial projects, including conducting aids and proposing appropriate solutions to solve problems technically and environmentally."
+      },
+      {
+        "kind": "item",
+        "text": "Conducting preliminary studies for projects and their technical and economic feasibility studies."
+      },
+      {
+        "kind": "item",
+        "text": "Planning and designing water stations, sewage and industrial stations, and preparing their executive drawings."
+      },
+      {
+        "kind": "item",
+        "text": "Preparing the specifications and specifications for the proposed water, sewage and industrial wastewater projects, in preparation for offering them to the executing companies."
+      },
+      {
+        "kind": "item",
+        "text": "Transferring technical knowledge generated from research and adapting it to develop or implement water, sewage and industrial plants using low-cost and modern technologies within the limits of legal rules for copyright and intellectual property protection."
+      },
+      {
+        "kind": "item",
+        "text": "Participate in examining and testing materials, devices and equipment for projects."
+      },
+      {
+        "kind": "item",
+        "text": "Periodic engineering supervision throughout the implementation of the project."
+      },
+      {
+        "kind": "item",
+        "text": "Conducting laboratory experiments on the quality of water produced from water, sewage and industrial plants."
+      }
+    ]
+  },
+  {
+    "id": "3933",
+    "locale": "ar",
+    "group": "services",
+    "title": "تصميم وتنفيذ محطات معالجة الصرف الصناعي",
+    "url": "https://thth.ly/%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d9%88%d8%aa%d9%86%d9%81%d9%8a%d8%b0-%d9%85%d8%ad%d8%b7%d8%a7%d8%aa-%d9%85%d8%b9%d8%a7%d9%84%d8%ac%d8%a9-%d8%a7%d9%84%d8%b5%d8%b1%d9%81-%d8%a7%d9%84%d8%b5%d9%86%d8%a7/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "تصميم محطات معالجة الصرف الصناعي"
+      },
+      {
+        "kind": "heading",
+        "text": "لدى خبراؤنا القدرة على انجاز التصاميم في مجال معالجة الصرف الصناعىوالصحى بما يتناسب مع المعايير الدولية الموضوعة لمثل هذه المشاريع، حيث نقوم باختيار أفضل السبل والتكنولوجيات الحديثة لتصميم محطات المعالجة حسب نوع وكميات الصرف مما يجعل نتائجنا مميزة واقتصادية ومطابقة بشكل فعال مع المعايير والقوانين ذات الصلة."
+      },
+      {
+        "kind": "heading",
+        "text": "تقوم شركة تنميات الحياة فى هذا المجال بما يلى:"
+      },
+      {
+        "kind": "item",
+        "text": "تصميم وتنفيذ محطات معالجة الصرف الصناعى"
+      },
+      {
+        "kind": "item",
+        "text": "الاشراف على تنفيذ محطات معالجة الصرف الصناعى"
+      },
+      {
+        "kind": "item",
+        "text": "اعادة تأهيل محطات معالجة الصرف الصناعىةاقتراح الحلول المناسبة لما تتعرض له من مشاكل"
+      },
+      {
+        "kind": "heading",
+        "text": "تقوم شركة تنميات الحياة بتقديم الاستشارات والدراسات الفنية والتصميم والتنفيذ لمشروعات المياه والصرف الصحي والصناعي متضمناً إجراء المعينات واقتراح الحلول المناسبة لمعالجة المشكلات فنياً وبيئياً ."
+      },
+      {
+        "kind": "item",
+        "text": "إجراء الدراسات الأولية للمشروعات ودراسات الجدوى الفنية والاقتصادية لها ."
+      },
+      {
+        "kind": "item",
+        "text": "تخطيط وتصميم محطات المياه ومحطات الصرف الصحي والصناعي وتجهيز الرسومات التنفيذية لها ."
+      },
+      {
+        "kind": "item",
+        "text": "إعداد كراسات الشروط والمواصفات الخاصة لمشروعات المياه والصرف الصحي والصرف الصناعي المقترحة تمهيداً لطرحها بين الشركات المنفذة"
+      },
+      {
+        "kind": "item",
+        "text": "نقل المعرفة الفنية المتولدة عن الأبحاث وتطويعها لتطوير أو تنفيذ محطات المياه والصرف الصحي والصناعي باستخدام تكنولوجيات منخفضة التكاليف وحديثة الاستخدام في حدود القواعد القانونية لحماية حق المؤلف والملكية الفكرية ."
+      },
+      {
+        "kind": "item",
+        "text": "المشاركة فى فحص واختبار المواد والأجهزة والمعدات الخاصة بالمشروعات ."
+      },
+      {
+        "kind": "item",
+        "text": "إشراف هندسي دوري طيلة تنفيذ المشروع ."
+      },
+      {
+        "kind": "item",
+        "text": "إجراء التجارب المعملية والخاصة بنوعيات المياه المنتجة من محطات المياه والصرف الصحي والصناعي ."
+      }
+    ]
+  },
+  {
+    "id": "3901",
+    "locale": "ar",
+    "group": "services",
+    "title": "معالجه المياه الملوثة والمياه المصاحبه للحفر",
+    "url": "https://thth.ly/%d9%85%d8%b9%d8%a7%d9%84%d8%ac%d9%87-%d8%a7%d9%84%d9%85%d9%8a%d8%a7%d9%87-%d8%a7%d9%84%d9%85%d9%84%d9%88%d8%ab%d8%a9-%d9%88%d8%a7%d9%84%d9%85%d9%8a%d8%a7%d9%87-%d8%a7%d9%84%d9%85%d8%b5%d8%a7%d8%ad/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "معالجه المياه الملوثة والمياه المصاحبه للحفر"
+      },
+      {
+        "kind": "heading",
+        "text": "معالجه المياه الملوثة والمياه المصاحبه للحفر"
+      },
+      {
+        "kind": "heading",
+        "text": "تنفيذ عقود مع الشركات لنقل وتدوال المخلفات الخطرة والغير خطرة، حيث أن الشركة حاصلة على موافقة بيئية رقم 5248 الصادرة من جهاز شئون البيئة بشأن نقل وتداول والتخلص الأمن من المخلفات الخطرة وغير الخطرة ( الصلبة والسائلة ) من مواقع تولدها بعموم الجمهورية إلى اماكن التدوير أو اماكن التخلص الأمنة والمعتمدة بيئيا بإستلام هذه المخلفات ومنها مركز العربية لذلك يقوم خبراء وإستشاري شركة فرست بإستخدام منهجيات التقنية الحديثة من أجل تقديم الحلول المثلى لحل المشكلات البيئية المعاصرة من خلال التالى"
+      },
+      {
+        "kind": "item",
+        "text": "الرقابة المنظمة لعملية الجمع والفصل للمخلفات الخطرة والغير خطرة"
+      },
+      {
+        "kind": "item",
+        "text": "النقل والمعالجة"
+      },
+      {
+        "kind": "item",
+        "text": "إعادة التدوير والإسترجاع"
+      },
+      {
+        "kind": "item",
+        "text": "التخلص النهائي فى الأماكن المعتمدة من جهاز شئون البيئة"
+      },
+      {
+        "kind": "heading",
+        "text": "نموذج إستلام وتسليم المخلفات الخطرة : وثيقة نقل المخلفات من المصدر إلى الموقع النهائي للتخلص منها وتتضمن المعلومات الخاصة بمكان التولد ومكان التخلص وبيانات المخلفات الخطرة"
+      },
+      {
+        "kind": "heading",
+        "text": "إستخدام وسائل النقل المناسبة والمتعددة التى تلائم ظروف التشغيل للحفاظ على أمن بيئة العمل"
+      },
+      {
+        "kind": "heading",
+        "text": "تأهيل فريق العمل القائم على نقل وتداول المخلفات الخطرة بإتباع وفهم لتعليمات الأمان الخاصة بالمخلفات الخطرة وطرق المكافحة المناسبة"
+      }
+    ]
+  },
+  {
+    "id": "3860",
+    "locale": "ar",
+    "group": "services",
+    "title": "معالجة مياة الصرف الصناعى",
+    "url": "https://thth.ly/%d9%85%d8%b9%d8%a7%d9%84%d8%ac%d8%a9-%d9%85%d9%8a%d8%a7%d8%a9-%d8%a7%d9%84%d8%b5%d8%b1%d9%81-%d8%a7%d9%84%d8%b5%d9%86%d8%a7%d8%b9%d9%89/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "معالجة مياة الصرف الصناعى"
+      },
+      {
+        "kind": "heading",
+        "text": "مياه الصرف الصناعي"
+      },
+      {
+        "kind": "heading",
+        "text": "تزايد عدد المنشآت الصناعية بشكل كبير جداً في مصر ، وزادت معها كميات المخلفات الصناعية وخاصة مياه الصرف الصناعي. و نظراً لخطورتها ، فإن مستويات الإنتاج المسموح بها من هذه المياه تتطلب معالجتها داخل المنشآت الصناعية."
+      },
+      {
+        "kind": "heading",
+        "text": "خطورة عدم معالجة مياه الصرف الصناعي :"
+      },
+      {
+        "kind": "heading",
+        "text": "يؤدي إطلاق مياه الصرف الصناعي مباشرة في شبكات الصرف الصحي دون معالجة إلى:"
+      },
+      {
+        "kind": "item",
+        "text": "تلويث خطير لمصادر المياه الجوفية أو مياه البحر والحياة البحرية عموماً"
+      },
+      {
+        "kind": "item",
+        "text": "رفع مستوى تلوث مياه الصرف الصحي إلى مستويات خطيرة تصعّب من معالجتها لكون معالجة مياه الصرف الصحي تختلف عن معالجة مياه الصرف الصناعي"
+      },
+      {
+        "kind": "item",
+        "text": "التسبب بتآكل شبكة الصرف الصحي"
+      },
+      {
+        "kind": "item",
+        "text": "كما يفوّت عدم معالجة مياه الصرف الصناعي فرصة إعادة استخدام المياه المعالجة داخل المنشأة لأغراض صناعية"
+      },
+      {
+        "kind": "heading",
+        "text": "تحتوي مياه الصرف الصناعي على العديد من الشوائب والملوثات الفيزيائية والبيولوجية والكيميائية المعقدة والسامة. ولذلك فإن معالجتها تتطلب خبرةً ومهارة خاصة . تقوم شركة فرست بمعالجة مياه الصرف الصناعي بعدة طرق معقدة غير الطرق المستخدمة في معالجة مياه الصرف الصحي التقليدية."
+      },
+      {
+        "kind": "heading",
+        "text": "بواسطة فريق عمل هندسي متخصص يتمتع بخبرة عالية في التحليل و التصميم و طرق المعالجة الحديثة، إذ نقدم لعملائنا خدمات متكاملة تشمل كافة المراحل، بدءاً بتحليل الاحتياجات حسب نوعية مياه الصرف الصناعي و نوع الصناعة التي تتم في المنشأة، مروراً بالتصميم ثم تركيب وحدة المعالجة و التدريب على آلية التشغيل ، و انتهاءاً بخدمات الضمان و الصيانة."
+      },
+      {
+        "kind": "heading",
+        "text": "طرق المعالجة التي نوفرها للعملاء :"
+      },
+      {
+        "kind": "item",
+        "text": "المعالجة البيولوجية الهوائية"
+      },
+      {
+        "kind": "item",
+        "text": "المعالجة البيولوجية الهوائية"
+      },
+      {
+        "kind": "item",
+        "text": "المعالجة الكيميائية والفيزيائية."
+      }
+    ]
+  },
+  {
+    "id": "3808",
+    "locale": "ar",
+    "group": "services",
+    "title": "ادارة المخلفات الخطرة ( نقل وتخلص)",
+    "url": "https://thth.ly/%d8%a7%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%ae%d9%84%d9%81%d8%a7%d8%aa-%d8%a7%d9%84%d8%ae%d8%b7%d8%b1%d8%a9-%d9%86%d9%82%d9%84-%d9%88%d8%aa%d8%ae%d9%84%d8%b5/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "ادارة المخلفات الخطرة ( نقل وتخلص)"
+      },
+      {
+        "kind": "heading",
+        "text": "المخلفات الخطرة"
+      },
+      {
+        "kind": "heading",
+        "text": "المخلفات الصناعية هي اي مواد غير مرغوب بها تنتج عن الانشطة والعمليات الصناعية المختلفة و تشمل على سبيل المثال المذيبات الكيميائية, الاصباغ, الحمأة, المعادن, الرماد, الدهانات, مواد التغليف, و اوعية التخزين الملوثة, و غيرها من المخلفات الصلبة، كما تشمل المخلفات السائلة كمياه الصرف الصناعي, و الزيوت المستهلكة و غيرها"
+      },
+      {
+        "kind": "heading",
+        "text": "توفر شركة تنميات الحياة خدمات إدارة المخلفات الصناعية التي تشمل كافة حالات النفايات الصلبة والسائلة. وتغطي شركة تنميات الحياة جميع مراحل إدارة المخلفات الصناعية ابتداءً من اعداد الخطط اللازمة لادارة المخلفات الصناعية لدى موقع العميل و مرورا بالتخزين و النقل و المعالجة و التخلص الآمن من المخلفات بصورةٍ مطابقة للمعايير المحلية و العالمية"
+      },
+      {
+        "kind": "heading",
+        "text": "تمتلك شركة تنميات الحياة اسطول من السيارات المخصصة لنقل المخلفات الصناعية وفقا لاعلى المعايير العالمية و وفقا لاجراءات علمية دقيقة بخطط تشغيلية مفصلة تشمل خطط الطوارئ و تدريب السائقين و انظمة المراقبة و التتبع بالاقمار الاصطناعية و الدورة المستندية المعتمدة من الجهات الرقابية ويعطى نموذج التتبع بناءا على ذلك"
+      },
+      {
+        "kind": "heading",
+        "text": "تقوم شركة تنميات الحياة بتصنيف المخلفات المستلمة لتحديد انسب الطرق العلمية الآمنة لمعالجتها أو تدويرها، و تشمل طرق المعالجة المتبعة بالمجمع البيئي الخاص بشركة تنميات الحياة تقنيات المعالجة الكيميائية و الفيزيائية و البيولوجية و تقنيات معالجة المياه و تقنيات فصل الزيوت و تقنيات استرجاع الزيوت و المواد البترولية من الحمأة البترولية وتقنيات الاكسدة الحرارية و عمليات التثبيت و التصليب الفيزيائي و غيرها من العمليات التي يتم تطويرها وفقا لمتطلبات المعالجة لاصناف المواد المختلفة"
+      },
+      {
+        "kind": "heading",
+        "text": "كما تمتلك شركة تنميات الحياة بالمجمع البيئي عدد من وحدات التخلص الآمن من المخلفات المختلفة تشمل مرادم الدرجة الاولى و الثانية و برك التبخير و حفر الحمأة و محارق النفايات الخطرة"
+      },
+      {
+        "kind": "heading",
+        "text": "تقوم شركة فرست بالتعاون مع عدد من الجهات المؤهلة في مجال اعادة تدوير بعض اصناف النفايات الصناعية بتطوير الآليات المناسبة لتدوير بعض الاصناف و ذلك بعد اجراء المعالجات الأولية اللازمة"
+      }
+    ]
+  },
+  {
+    "id": "3781",
+    "locale": "ar",
+    "group": "services",
+    "title": "إدارة المخلفات الصيدلانية و الدوائية",
+    "url": "https://thth.ly/%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%ae%d9%84%d9%81%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%8a%d8%af%d9%84%d8%a7%d9%86%d9%8a%d8%a9-%d9%88-%d8%a7%d9%84%d8%af%d9%88%d8%a7%d8%a6%d9%8a%d8%a9/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "إدارة المخلفات الصيدلانية و الدوائية"
+      },
+      {
+        "kind": "heading",
+        "text": "تتراكم كميات ضخمة من الأدوية والمشتقات الصيدلانية في كل دول العالم بدون استثناء سواء الدول الفقيرة أو الغنية، وفي أماكن عدة كالصيدليات والمستشفيات و المراكز الصحية و المنازل والمستودعات الطبية المخصصة لتخزين الأدوية , بالإضافة إلى أن البعض من تلك الأدوية آمن للإستخدام و البعض خطير جداً و البعض الآخر تالف أو منتهي الصلاحية لايعرف مدى تأثيره على صحة الأفراد كما يجهل أضرارها على البيئة بصفة عامة"
+      },
+      {
+        "kind": "heading",
+        "text": "تمتلك شركة تنميات الحياة بالمجمع البيئي عدد من وحدات التخلص الآمن من المخلفات المختلفة لتشمل وحدات الأكسدة الحرارية ( محارق ) ، مرادم الدرجة الأولى و الدرجة الثانية"
+      },
+      {
+        "kind": "heading",
+        "text": "كما نسعى في شركة تنميات الحياة للحد من الأثار البيئية الضارة الناجمة عن التخلص غير السليم من المخلفات الصيدلانية و الدوائية التالفة و المنتهية الصلاحية , من خلال التطوير المستمر لخطط تشمل جمع و نقل ومعالجة و التخلص الآمن و النهائي من المخلفات الصيدلانية و الدوائية الصادرة عن جميع أنشطة الرعاية الصحية و شركات الأدوية و المصانع و الموزعين و الوكلاء في جميع انحاء جمهورية مصر العربية لتشمل مخلفات ( الأدوية البشرية – الأدوية البيطرية – مستحضرات التجميل – المواد الاستهلاكية الصحية , المستلزمات طبية , حليب الأطفال ) و غيرها من المخلفات الصيدلانية"
+      }
+    ]
+  },
+  {
+    "id": "4600",
+    "locale": "en",
+    "group": "company",
+    "title": "Gallery",
+    "url": "https://thth.ly/en/gallery/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "Gallery"
+      }
+    ]
+  },
+  {
+    "id": "3393",
+    "locale": "ar",
+    "group": "company",
+    "title": "معرض الصور",
+    "url": "https://thth.ly/%d9%85%d8%b9%d8%b1%d8%b6-%d8%a7%d9%84%d8%b5%d9%88%d8%b1/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "معرض الصور"
+      }
+    ]
+  },
+  {
+    "id": "4503",
+    "locale": "en",
+    "group": "home",
+    "title": "Home",
+    "url": "https://thth.ly/en/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9-english/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "Services We Provide"
+      },
+      {
+        "kind": "p",
+        "text": "Design, implementation, supervision, and monitoring of environmental projects; preparation of research and Environmental Impact Assessment (EIA) studies; environmental audits; and assessment of environmental conditions and corrosion."
+      },
+      {
+        "kind": "p",
+        "text": "Tanmiyat Al-Hayat Company for Environmental and Archaeological Studies and Works evaluates the environmental performance of new and existing factories and facilities, and conducts all chemical and environmental tests and analyses in specialized scientific laboratories."
+      },
+      {
+        "kind": "p",
+        "text": "Backed by strong scientific expertise, Tanmiyat Al-Hayat Company for Environmental and Archaeological Studies and Works delivers specialized training courses across all environmental fields and occupational health and safety disciplines."
+      },
+      {
+        "kind": "heading",
+        "text": "Other services"
+      },
+      {
+        "kind": "p",
+        "text": "Tanmiyat Al-Hayat Company for Environmental and Archaeological Studies and Works provides all its services in tests, analyses, measurements, verification, calibration, and sub-grants to factories and companies."
+      },
+      {
+        "kind": "heading",
+        "text": "Designing wastewater treatment plants and drinking water purification"
+      },
+      {
+        "kind": "p",
+        "text": "Design and implementation of industrial and sanitary drainage treatment plants and drinking water, supervising the implementation of industrial waste treatment plants and rehabilitation of industrial waste treatment plants"
+      },
+      {
+        "kind": "heading",
+        "text": "Training"
+      },
+      {
+        "kind": "p",
+        "text": "Tanmiyat Al-Hayat Company for Environmental and Archaeological Studies and Works is proud of its management of an integrated training center that provides training courses in the fields of quality, environment, safety, occupational health, calibration work, tests, etc."
+      },
+      {
+        "kind": "heading",
+        "text": "Occupational safety and health services and studies"
+      },
+      {
+        "kind": "p",
+        "text": "Tanmiyat Al Hayat Company for Environmental and Archaeological Studies and Works, through a global network of our business partners, provides occupational safety and health services."
+      },
+      {
+        "kind": "heading",
+        "text": "Environmental services and studies"
+      },
+      {
+        "kind": "p",
+        "text": "Tanmiyat Al-Hayat Company for Environmental and Archaeological Studies and Works through a global network of our business partners provides various environmental and scientific services such as studies, consultations and other services in the field of the environment."
+      },
+      {
+        "kind": "heading",
+        "text": "Tests and analysis"
+      },
+      {
+        "kind": "p",
+        "text": "Tanmiyat Al-Hayat Company for Environmental and Archaeological Studies and Works provides testing and analysis services for various industries, including testing and analysis of materials, water, etc."
+      },
+      {
+        "kind": "p",
+        "text": "Services Provided:"
+      },
+      {
+        "kind": "heading",
+        "text": "1. Conducting field studies to collect data and preparing comprehensive reports on findings and interdisciplinary studies carried out across targeted areas.\n2. Providing recommendations for the preservation of archaeological sites, methods for protecting them from environmental factors, supporting scientific research in modern archaeology, offering consultancy on laws and regulations related to antiquities and heritage, and contributing to awareness of environmental issues affecting historic cities.\n3. Analyzing and addressing environmental challenges in archaeological cities, developing appropriate solutions using scientific techniques, and organizing workshops and training programs for those interested in archaeology.\n4. Safe disposal of expired and unusable human and veterinary pharmaceuticals.\n5. Treatment of soil and groundwater contamination, marine pollution control, and execution of various coastal and offshore environmental works.\n6. Delivering training programs in medical waste management and other waste streams, including safe disposal methods.\n7. Studying, designing, supplying, and installing solar energy systems, along with providing solutions to related technical challenges.\n8. Providing city cleaning services and supervision, as well as pest and rodent control.\n9. Preparing Environmental Impact Assessment (EIA) studies, environmental audits, environmental performance evaluations, and conducting baseline environmental surveys.\n10. Developing engineering designs for projects and supervising their implementation in accordance with environmentally friendly standards.\n11. Preparing and studying waste management plans and remediating contaminated sites.\n12. Establishing and operating specialized environmental laboratories and conducting radiation measurement analyses.\n13. Cleaning tanks and treating sludge, oils, and contaminants in industrial units.\n14. Installing and maintaining pollution control systems and environmentally friendly equipment.\n15. Delivering environmental training, qualification programs, awareness activities, and specialized workshops.\n16. Safe disposal of drilling waste contaminated with radiation using scientifically approved methods.\n17. Studying and implementing water treatment systems, designing wastewater treatment plants, and supervising their execution and operation.\n18. Conducting geophysical surveys and designing water drainage and flood management systems.\n19. Developing environmental databases and Geographic Information Systems (GIS).\n20. Designing and managing solid waste landfills, biogas systems, and measuring gas emissions and noise pollution.\n21. Supplying, installing, and operating incinerators and equipment for the disposal of medical, chemical, pesticide, and industrial waste.\n22. Preparing environmental health and safety plans and delivering awareness lectures on virus prevention and control methods."
+      },
+      {
+        "kind": "heading",
+        "text": "About Us"
+      },
+      {
+        "kind": "p",
+        "text": "Tanmiyat Al-Hayat Company for Environmental and Archaeological Studies and Works is a fully Libyan company, locally registered under Commercial Registration No. 13028 and Chamber of Commerce No. 9197. The company specializes in the design, implementation, supervision, and monitoring of environmental projects; the preparation of research and Environmental Impact Assessment (EIA) studies; conducting environmental audit studies; assessing environmental conditions and corrosion; and evaluating the environmental performance of new and existing factories and facilities. It also conducts comprehensive chemical and environmental testing and analyses in specialized scientific laboratories."
+      },
+      {
+        "kind": "item",
+        "text": "The most important business of the company"
+      },
+      {
+        "kind": "item",
+        "text": "Our partners"
+      },
+      {
+        "kind": "heading",
+        "text": "Tanmiyat Al-Hayat Company for Environmental and Archaeological Studies and Works is a leading provider of Environmental Impact Assessment (EIA) studies, environmental performance evaluations, and environmental condition assessments for all types of projects, as well as environmental management system development for both existing and new projects, and training in environmental and occupational health and safety fields."
+      },
+      {
+        "kind": "heading",
+        "text": "Contact Us"
+      },
+      {
+        "kind": "p",
+        "text": "Do you have questions or want to communicate with us? Email us, we will contact you, or phone from 8:00 to 18:00 from Sunday to Thursday – we will be happy to talk."
+      },
+      {
+        "kind": "heading",
+        "text": "Email"
+      },
+      {
+        "kind": "heading",
+        "text": "mshhop2011@gmail.com"
+      },
+      {
+        "kind": "heading",
+        "text": "call us"
+      },
+      {
+        "kind": "heading",
+        "text": "0913919072"
+      },
+      {
+        "kind": "heading",
+        "text": "whatsapp"
+      },
+      {
+        "kind": "heading",
+        "text": "0927323896"
+      }
+    ]
+  },
+  {
+    "id": "1711",
+    "locale": "ar",
+    "group": "home",
+    "title": "الرئيسية",
+    "url": "https://thth.ly/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "الخدمات التي نقدمها"
+      },
+      {
+        "kind": "p",
+        "text": "متخصصة في تصميم وتنفيذ وإشراف ومتابعة كافة المشاريع البيئية وإعداد البحوث ودراسات تقييم الأثر البيئي، وإجراء دراسات المراجعة البيئية وتقييم الوضع البيئي والتأكل"
+      },
+      {
+        "kind": "p",
+        "text": "وتقوم شركة تنميات الحياة للدراسات والأعمال البيئية والأثرية بتقييم الأداء البيئي للمصانع والمنشأت المستحدثة والقائمة وإجراء كافة الفحوصات والتحاليل الكيميائية والبيئية في مختبرات علمية متخصصة"
+      },
+      {
+        "kind": "p",
+        "text": "تمتلك شركة تنميات الحياة للدراسات والأعمال البيئية والأثرية الخبرة العلمية للقيام بدورات تأهيلية متخصصة في كافة المجالات البيئية ومجالات الأمن والسلامة المهنية"
+      },
+      {
+        "kind": "heading",
+        "text": "خدمات أخرى"
+      },
+      {
+        "kind": "p",
+        "text": "تقدم شركة تنميات الحياة للدراسات والأعمال البيئية والأثرية كل خدماتها فى الاختبارات والتحاليل والقياسات والتحقق والمعايرة والمنح من الباطن للمصانع والشركات"
+      },
+      {
+        "kind": "heading",
+        "text": "تصميم محطات ومعالجة مياه الصرف وتنقية مياه الشرب"
+      },
+      {
+        "kind": "p",
+        "text": "تصميم وتنفيذ محطات معالجة الصرف الصناعى والصحى ومياه الشرب والاشراف على تنفيذ محطات معالجة الصرف الصناعى واعادة تأهيل محطات معالجة الصرف الصناعى"
+      },
+      {
+        "kind": "heading",
+        "text": "التدريب"
+      },
+      {
+        "kind": "p",
+        "text": "تفتخر شركة تنميات الحياة للدراسات والأعمال البيئية والأثرية باداراتها لمركز تدريبي متكامل يعني بالدورات التدريبية في مجال الجودة والبيئة والسلامة والصحة المهنية واعمال المعايرة والاختبارات وغيرها."
+      },
+      {
+        "kind": "heading",
+        "text": "خدمات ودراسات السلامة والصحة المهنية"
+      },
+      {
+        "kind": "p",
+        "text": "تقوم شركة تنميات الحياة للدراسات والأعمال البيئية والأثرية من خلال شبكة عالمية من شركائنا في العمل بتوفير خدمات السلامة والصحة المهنية."
+      },
+      {
+        "kind": "heading",
+        "text": "الخدمات والدراسات البيئية"
+      },
+      {
+        "kind": "p",
+        "text": "تقوم شركة تنميات الحياة للدراسات والأعمال البيئية والأثرية من خلال شبكة عالمية من شركائنا في العمل بتوفير الخدمات البيئة والعلمية المختلفة من دراسات واستشارات وغيرها من خدمات في مجال البيئة"
+      },
+      {
+        "kind": "heading",
+        "text": "الاختبارات والتحليل"
+      },
+      {
+        "kind": "p",
+        "text": "تقدم شركة تنميات الحياة للدراسات والأعمال البيئية والأثرية خدمات الاختبارات والتحاليل لمختلف الصناعات من اختبارات وتحاليل المواد والمياه وغيرها."
+      },
+      {
+        "kind": "heading",
+        "text": "الخدمات التي تقدمها الشركة:"
+      },
+      {
+        "kind": "heading",
+        "text": "1- اجراء الدراسات الميدانية لجمع البيانات وكتابة تقارير شاملة عن النتائج والدراسات البينية تم اجراؤها على المناطق.\n2 تقديم التوصيات للحفاظ على المواقع الأثرية وطيفية حمايتها من العوامل البيئية ودعم البحث العلمي في مجال الآثار الحديثة وتقديم الاستشارات حول القوانين واللوائح المتعلقة بالآثار والتراث والمساهمة في نشر المعرفة وحول المشاكل البيئية التي تتعرض لها المدن الأثرية.\n3- التوفيق والتحليل للمشاكل البيئية على المدن الأثرية وتحليها ووضع الحلول المناسبة لها باستخدام التقنيات علمية و تنظيم ورش عمل ودورات تدريبية للمهتمين بمجال الآثار.\n4-التخلص من الأدوية البشرية والبيطرية منتهية الصالحية وغير الصالحة للاستعمال.\n5- معالجة تلوث التربة والمياه الجوفية و معالجة التلوث البحري وتنفيذ الاعمال البينية الشاطئية والبحرية بمختلف أنواعها.\n6- اعداد دورات تدريبية في ادارة النفايات الطبية وغيرها وكيفية التخلص منها.\n7- دراسة وتصميم وتركيب وتوريد أنظمة الطاقة الشمسية واعداد الحلول للمشاكل التقنية بها .\n8- تقديم خدمات نظافة للمدن والاشراف عليها وكذلك مكافحة القوارض والحشرات .\n9- إعداد دارسات تقييم الاثر البيئي والمراجعة البيئية وتقييم الأداء البيني والقيام بالأعمال والمسوحات البيئية الأساسية .\n10- القيام بالتصاميم الهندسية للمشروعات والاشراف على تنفيذها وفق المعايير الصديقة البيئية.\n11- إعداد ودراسة خطط وإدارة المخلفات ومعالجة المواقع الملوثة .\n12- انشاء وتشغيل المختبرات البيئية المتخصصة وإجراء تحاليل قياسات القدرة الإشعاعية.\n13- القيام بأعمال تنظيف الخزانات ومعالجة الترسبات والزيوت والمواد الملوثة في الوحدات الصناعية .\n14- تركيب وصيانة معالجات التحكم في التلوث والاجهزة الصديقة للبيئية.\n15- القيام بأنشطة التدريب والتأهيل والتوعية البيئية وتقديم ورش عمل بيئية متخصصة .\n16- التخلص من مخلفات الحفر الملوثة بالاشعاعات بالطرق العلمية السليمة.\n17- دراسة وتنفيذ نظم معالجة المياة وتصميم محطات مياه الصرف الصحي والاشراف على تنقيدها وتشغيلها.\n18- القيام بالمسوحات الجيوفيزيائية وإعداد وتصميم أنظمة تصريف المياه والفيضانات.\n19- تأسيس واعداد انظمة قواعد المعلومات البيئية ونظم المعلومات الجغرافية.\n20- تصميم وإدارة مكبات النفايات الصلبة وانظمة الغاز الحيوي وقياس الانبعاثات الغازية و التلوث الضوضائي .\n21- توريد وتركيب وتشغيل المحارق واجهزة التخلص من النفايات الطبية والكيميائية والمبيدات الحشرية والصناعية .\n22 اعداد خطط الصحة والسلامة البيئية واعطاء محاضرات توعوية في طرق مكافحة الفيروسات والوقاية منها."
+      },
+      {
+        "kind": "heading",
+        "text": "أضف النص الخاص بالعنوان هنا"
+      },
+      {
+        "kind": "heading",
+        "text": "معلومات عنا"
+      },
+      {
+        "kind": "p",
+        "text": "شركة تنميات الحياة للدراسات والأعمال البيئية والأثرية هي شركة ليبية بالكامل ومسجلة محليا بسجل تجاري رقم 13028 وغرفة تجارية رقم 9197، متخصصة في تصميم وتنفيذ وإشراف ومتابعة كافة المشاريع البيئية وإعداد البحوث ودراسات تقييم الأثر البيئي، وإجراء دراسات المراجعة البيئية وتقييم الوضع البيئي والتأكل وتقييم الأداء البيئي للمصانع والمنشأت المستحدثة والقائمة وإجراء كافة الفحوصات والتحاليل الكيميائية والبيئية في مختبرات علمية متخصصة"
+      },
+      {
+        "kind": "item",
+        "text": "شركاؤنا"
+      },
+      {
+        "kind": "item",
+        "text": "اهم اعمال الشركة"
+      },
+      {
+        "kind": "heading",
+        "text": "تعد شركة تنميات الحياة للدراسات والاعمال البيئيه الأثرية رائده في دراسات تقييم الاثر البيئي ودراسات تقييم الاداء البيئي ودراسات تقييم الوضع البيئي للمشاريع كافة ومجال بناء الادارة البيئية للمشاريع القائمة والمستحدثة والتدريب في مجالات البيئة والامن والسلامة"
+      },
+      {
+        "kind": "heading",
+        "text": "اتصل بنا"
+      },
+      {
+        "kind": "p",
+        "text": "هل لديك تساؤلات او تريد التواصل معنا ؟ مراسلتنا على البريد الإلكتروني، ونحن سوف نقوم بالاتصال بكم، أو الهاتف 8:00 حتي 18:00 من الاحد إلى الخميس – سنكون سعداء للتحدث."
+      },
+      {
+        "kind": "heading",
+        "text": "whatsapp"
+      },
+      {
+        "kind": "heading",
+        "text": "0927323896"
+      },
+      {
+        "kind": "heading",
+        "text": "call us"
+      },
+      {
+        "kind": "heading",
+        "text": "0913919072"
+      },
+      {
+        "kind": "heading",
+        "text": "Email"
+      },
+      {
+        "kind": "heading",
+        "text": "info@thth.ly"
+      }
+    ]
+  },
+  {
+    "id": "4504",
+    "locale": "en",
+    "group": "company",
+    "title": "Contact Us",
+    "url": "https://thth.ly/en/contact-us/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "Contact Us"
+      },
+      {
+        "kind": "item",
+        "text": "AL khums"
+      },
+      {
+        "kind": "item",
+        "text": "0913919072"
+      },
+      {
+        "kind": "item",
+        "text": "0927323896"
+      },
+      {
+        "kind": "item",
+        "text": "info@thth.ly"
+      }
+    ]
+  },
+  {
+    "id": "1072",
+    "locale": "ar",
+    "group": "company",
+    "title": "اتصل بنا",
+    "url": "https://thth.ly/%d8%a7%d8%aa%d8%b5%d9%84-%d8%a8%d9%86%d8%a7/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "تواصل معنا"
+      },
+      {
+        "kind": "item",
+        "text": "الخمس"
+      },
+      {
+        "kind": "item",
+        "text": "0913919072"
+      },
+      {
+        "kind": "item",
+        "text": "0927323896"
+      },
+      {
+        "kind": "item",
+        "text": "info@thth.ly"
+      }
+    ]
+  },
+  {
+    "id": "4595",
+    "locale": "en",
+    "group": "company",
+    "title": "Our Partners",
+    "url": "https://thth.ly/en/our-partners/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "Our Partners"
+      },
+      {
+        "kind": "heading",
+        "text": "Libyan Center for Environmental Science and Technology Studies and Research"
+      }
+    ]
+  },
+  {
+    "id": "1070",
+    "locale": "ar",
+    "group": "company",
+    "title": "شركاؤنا",
+    "url": "https://thth.ly/%d8%b4%d8%b1%d9%83%d8%a7%d8%a4%d9%86%d8%a7/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "شركاؤنا"
+      },
+      {
+        "kind": "heading",
+        "text": "المركز الليبي لدراسات وبحوث علوم وتكنولوجيا البيئة"
+      }
+    ]
+  },
+  {
+    "id": "4514",
+    "locale": "en",
+    "group": "company",
+    "title": "Employment",
+    "url": "https://thth.ly/en/employment/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "Employment"
+      },
+      {
+        "kind": "item",
+        "text": "About company"
+      },
+      {
+        "kind": "heading",
+        "text": "How can we help you ? Contact us at First Company so we can help you."
+      },
+      {
+        "kind": "item",
+        "text": "Contact Us"
+      },
+      {
+        "kind": "heading",
+        "text": "FIRST is a leading environment, inspection, Calibration, Validation, verification, testing and Certification Company"
+      }
+    ]
+  },
+  {
+    "id": "4797",
+    "locale": "en",
+    "group": "industries",
+    "title": "oil and gas",
+    "url": "https://thth.ly/en/your-industry/oil-and-gas/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "oil and gas"
+      },
+      {
+        "kind": "item",
+        "text": "About company"
+      },
+      {
+        "kind": "item",
+        "text": "Safety procedures"
+      },
+      {
+        "kind": "item",
+        "text": "Contact Us"
+      },
+      {
+        "kind": "heading",
+        "text": "Strong technologies, knowledge-based methodology and commitment to quality and safety allow us to provide innovative solutions to every part of the oil and gas industry. Our internal and external business services enrich every stage of the value chain, influencing everything from transporting fuels and heating products to plastics, fertilizers and pharmaceuticals. Our global experts provide an independent service focused on responding to customer needs and providing a competitive advantage."
+      },
+      {
+        "kind": "heading",
+        "text": "Whether you are engaged in the exploration, extraction, refining, transportation or marketing of oil, gas, oil soils or other hydrocarbons, Tanmiat El-hiate provides a comprehensive range of services to support and improve your business in the environmental fields."
+      },
+      {
+        "kind": "heading",
+        "text": "With value at the heart of your business, it is essential to ensure that all equipment that measures or allocates extracted hydrocarbons is operating at its best and providing accurate information. We can assist you with registration and calibration services, emissions measurements, and measurement consulting services to ensure the highest levels of measurement accuracy."
+      },
+      {
+        "kind": "heading",
+        "text": "Also, to support offshore activities, we can provide stock and production fluid analysis, sample management and distribution and unconventional resource services, such as coal platform methane analysis and well testing services."
+      },
+      {
+        "kind": "heading",
+        "text": "For the internal sector, we provide distribution and retail support, including calibration services, facility monitoring, leak detection and maintenance. As the oil and gas industry can be very complex, we have a global team of experts to help you position your products where they are needed, environmentally safe and in compliance with national and international standards."
+      },
+      {
+        "kind": "heading",
+        "text": "Tanmiyat Al Hayat Company for Environmental and Archaeological Studies and Works is a pioneer in the field of environmental studies, testing, inspection, accreditation and verification, as it possesses unprecedented experience and extremely huge know-how."
+      }
+    ]
+  },
+  {
+    "id": "1061",
+    "locale": "ar",
+    "group": "industries",
+    "title": "النفط والغاز",
+    "url": "https://thth.ly/%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%86%d8%a7%d8%b9%d8%a7%d8%aa/%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d9%88%d8%a7%d9%84%d8%ba%d8%a7%d8%b2/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "النفط والغاز"
+      },
+      {
+        "kind": "item",
+        "text": "نبذة عن الشركة"
+      },
+      {
+        "kind": "item",
+        "text": "إجراءات السلامة"
+      },
+      {
+        "kind": "item",
+        "text": "اتصل بنا"
+      },
+      {
+        "kind": "heading",
+        "text": "تسمح لنا التقنيات القوية والمنهجية المعتمدة على المعرفة والالتزام بالجودة والسلامة بتوفير حلول إبداعية لكل جزء من صناعة النفط والغاز. وتثري الخدمات التي نوفرها في قطاعات الأعمال الداخلية والخارجية كل مرحلة من مراحل سلسلة القيم وتؤثر على كل شيء من نقل الوقود وتسخين المنتجات للمواد البلاستيكية والأسمدة والمواد الدوائية. يوفر خبراؤنا العالميين خدمة مستقلة تركز على الاستجابة لاحتياجات العملاء وتوفير ميزة تنافسية."
+      },
+      {
+        "kind": "heading",
+        "text": "سواء كنت تعمل في مجال التنقيب أو الاستخراج أو التصفية أو النقل أو التسويق للنفط أو الغاز أو تربة النفط أو غير ذلك من الهيدروكربونات، توفر شركة تنميات الحياة مجموعة شاملة من الخدمات لدعم وتحسين الأعمال الخاصة بك في المجالات البيئية."
+      },
+      {
+        "kind": "heading",
+        "text": "ونظرًا لأن صميم عملك يتسم بالقيمة الكبيرة، من الضروري ضمان أن كل المعدات التي تقوم بقياس أو تخصيص الهيدروكربونات التي يتم استخلاصها تعمل في أفضل حالاتها وتوفر معلومات دقيقة. ويمكن أن نساعدك فيما يتعلق بخدمات التسجيل والمعايرة، وقياسات الانبعاثات، وقياس خدمات الاستشارة لضمان أعلى مستويات دقة القياسات."
+      },
+      {
+        "kind": "heading",
+        "text": "وأيضًا، لدعم الأنشطة الخارجية، يمكننا أن نوفر تحليل المخزون وسوائل الإنتاج، وإدارة وتوزيع العينات وخدمات الموارد غير التقليدية، مثل تحليل ميثان منصة الفحم وخدمات اختبار الآبار."
+      },
+      {
+        "kind": "heading",
+        "text": "وبالنسبة للقطاع الداخلي، فإننا نوفر الدعم فيما يتعلق بالتوزيع والتجزئة، بما في ذلك خدمات المعايرة وعمليات مراقبة المنشآت واكتشاف التسرب والصيانة. وحيث إن مجال النفط والغاز يمكن أن يكون معقدًا للغاية، فإننا لدينا فريق عالمي من الخبراء لمساعدتك على وضع منتجاتك في المكان المرغوب لها، بشكل آمن بيئيا وبما يتوافق مع المعايير القومية والدولية."
+      },
+      {
+        "kind": "heading",
+        "text": "تعد شركة تنميات الحياة للدراسات والأعمال البيئية والأثرية رائدة في مجال الدراسات البيئية والاختبار والفحص والاعتماد والتحقق، حيث تمتلك خبرة غير مسبوقة ودراية ضخمة للغاية."
+      }
+    ]
+  },
+  {
+    "id": "4801",
+    "locale": "en",
+    "group": "industries",
+    "title": "Mining",
+    "url": "https://thth.ly/en/your-industry/mining/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "Mining"
+      },
+      {
+        "kind": "item",
+        "text": "About company"
+      },
+      {
+        "kind": "item",
+        "text": "Safety procedures"
+      },
+      {
+        "kind": "item",
+        "text": "Contact Us"
+      },
+      {
+        "kind": "heading",
+        "text": "In a globalized world, developing technologies, increasing regulations, changing markets, and exploration and mining are facing more complex challenges than ever before. To help you meet these challenges, Tanmiat El-hiate provides a comprehensive suite of consulting that covers exploration, plant design, engineering, production, industrial applications, decommissioning and shutdown, and provides testing, technical and trading services as well as consulting to help you achieve more growth and gain more efficiencies, while improving your speed. Marketing and risk reduction. Our industry experts can help you get the most out of market developments in technology, allowing you to maximize opportunities and stay ahead of the competition."
+      },
+      {
+        "kind": "heading",
+        "text": "In the exploration phase, we provide a wide range of services, ranging from geochemical testing, resource calculations, technical reports, mineralogy, scoping studies, blueprint development, extension services and environmental services. The specialists working with us are at your service to provide you with guidance on the most appropriate technologies for your project, as well as provide data and charts to help you develop the project, and we carry out inspections for shipments and carriers, testing inventory control equipment, and commercial analytics, in addition to providing a full range of standards analysis and testing services, we can provide Ultra-modern mobile laboratories to install and staff laboratories on site providing you with your own dedicated testing facilities, anywhere in the world."
+      }
+    ]
+  },
+  {
+    "id": "1059",
+    "locale": "ar",
+    "group": "industries",
+    "title": "التعدين",
+    "url": "https://thth.ly/%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%86%d8%a7%d8%b9%d8%a7%d8%aa/%d8%a7%d9%84%d8%aa%d8%b9%d8%af%d9%8a%d9%86/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "التعدين"
+      },
+      {
+        "kind": "item",
+        "text": "نبذة عن الشركة"
+      },
+      {
+        "kind": "item",
+        "text": "إجراءات السلامة"
+      },
+      {
+        "kind": "item",
+        "text": "اتصل بنا"
+      },
+      {
+        "kind": "heading",
+        "text": "في عالم يتسم بالعولمة، يواجه تطوير التقنيات وزيادة اللوائح والأسواق المتغيرة والتنقيب والتعدين المزيد من التحديات المعقدة أكثر من ذي قبل. ولمساعدتك على الوفاء بهذه التحديات، توفر شركة تنميات الحياة مجموعة شاملة من الاستشارات التي تغطي التنقيب وتصميم المصانع والهندسة والإنتاج والتطبيقات الصناعية وإنهاء العمل والإغلاق، كما توفر خدمات الاختبار والتقنية والتجارة بالإضافة إلى الاستشارات للمساعدة على تحقيق المزيد من النمو وكسب المزيد من الكفاءات، مع تحسين سرعتك في التسويق وتقليل المخاطر. ويمكن أن يساعدك خبراء الصناعة العاملون معنا على تحقيق أكبر استفادة ممكنة من التطورات الحادثة في الأسواق في التقنيات، مما يتيح لك تعظيم الفرص والبقاء على قمة المنافسة."
+      },
+      {
+        "kind": "heading",
+        "text": "في مرحلة التنقيب، نوفر مجموعة كبيرة من الخدمات، التي تتراوح بين الاختبارات الجيوكيميائية، وحسابات الموارد، والتقارير الفنية، وعلم المعادن، ودراسات تحديد النطاقات وتطوير المخططات، وخدمات الإرشاد والخدمات البيئية. المتخصصون العاملون معنا فى خدمتك لتوفير الإرشاد لك حول أنسب التقنيات لمشروعك كما يوفرون البيانات والمخططات لمساعدتك على تطوير المشروع، ونقوم بعمليات الفحص للشحنات وللسفن الناقلة، واختبار معدات مراقبة المخزون، والتحليلات التجارية، بالإضافة إلى توفير مجموعة كاملة من خدمات تحليل واختبار المعايير، يمكن أن نوفر معامل متنقلة حديثة للغاية وحتى تركيب وتزويد المعامل في الموقع بالموظفين مما يوفر لك مرافق الاختبار المخصصة الخاصة بك، في أي مكان في العالم."
+      }
+    ]
+  },
+  {
+    "id": "4804",
+    "locale": "en",
+    "group": "industries",
+    "title": "Industrial manufacturing",
+    "url": "https://thth.ly/en/your-industry/industrial-manufacturing/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "Industrial manufacturing"
+      },
+      {
+        "kind": "item",
+        "text": "About company"
+      },
+      {
+        "kind": "item",
+        "text": "Safety procedures"
+      },
+      {
+        "kind": "item",
+        "text": "Contact Us"
+      },
+      {
+        "kind": "heading",
+        "text": "Our international team of engineers supports the integrity, safety and reliability of your activities, equipment and processes with innovative technical solutions. We provide guidance on implementing growth strategy and marketing best practices for industrial manufacturing and trading and perform testing and compliance assessments to ensure that operations and projects meet all requirements for quality and performance and minimize the environmental impact of the industry."
+      },
+      {
+        "kind": "heading",
+        "text": "At Tanmiyat Al Hayat Company for Environmental and Archaeological Studies and Works, we have a comprehensive range of services to help manage manufacturing processes smoothly and with minimal environmental damage, whether you are manufacturing components or finished products that are sold directly to customers. As a leading testing, certification, verification and inspection company, we understand the manufacturing industry, from process control to logistics."
+      },
+      {
+        "kind": "heading",
+        "text": "We can help you ensure that your products and processes all comply with regulations that are specific to your manufacturing industry, and help you demonstrate that you fully comply with the laws."
+      }
+    ]
+  },
+  {
+    "id": "1057",
+    "locale": "ar",
+    "group": "industries",
+    "title": "التصنيع الصناعي",
+    "url": "https://thth.ly/%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%86%d8%a7%d8%b9%d8%a7%d8%aa/%d8%a7%d9%84%d8%aa%d8%b5%d9%86%d9%8a%d8%b9-%d8%a7%d9%84%d8%b5%d9%86%d8%a7%d8%b9%d9%8a/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "التصنيع الصناعي"
+      },
+      {
+        "kind": "item",
+        "text": "نبذة عن الشركة"
+      },
+      {
+        "kind": "item",
+        "text": "إجراءات السلامة"
+      },
+      {
+        "kind": "item",
+        "text": "اتصل بنا"
+      },
+      {
+        "kind": "heading",
+        "text": "يدعم فريقنا الدولي من المهندسين نزاهة وسلامة واعتمادية الأنشطة والمعدات والعمليات الخاصة بك من خلال حلول فنية إبداعية. إننا نوفر الإرشادات حول تنفيذ إستراتيجية النمو وأفضل ممارسات التسويق من أجل التصنيع الصناعي والتجارة وتنفيذ الاختبارات وتقييمات التوافق لضمان أن العمليات والمشروعات تفي بكل متطلبات الجودة والأداء وتقليل التأثير البيئي للصناعة."
+      },
+      {
+        "kind": "heading",
+        "text": "في شركة تنميات الحياة للدراسات والأعمال البيئية والأثرية، لدينا مجموعة شاملة من الخدمات للمساعدة على إدارة عمليات التصنيع بشكل سلس وبأقل الاضرار البيئية، سواء كنت تقوم بتصنيع المكونات أو المنتجات النهائية التي يتم بيعها بشكل مباشر إلى العملاء. وبصفتنا شركة رائدة في مجال الاختبارات والاعتماد والتحقق والفحص، فإننا نفهم صناعة التصنيع، من التحكم في العمليات وحتى اللوجيستيات."
+      },
+      {
+        "kind": "heading",
+        "text": "يمكن أن نساعدك على ضمان أن المنتجات والعمليات لديك تلتزم جميعها باللوائح التي تتعلق بشكل خاص بمجال التصنيع الذي تعمل به، كما نساعدك على إثبات أنك تلتزم بشكل تام بالقوانين."
+      }
+    ]
+  },
+  {
+    "id": "4807",
+    "locale": "en",
+    "group": "industries",
+    "title": "Chemicals",
+    "url": "https://thth.ly/en/your-industry/industrial-manufacturing-2/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "Chemicals"
+      },
+      {
+        "kind": "item",
+        "text": "About company"
+      },
+      {
+        "kind": "item",
+        "text": "Safety procedures"
+      },
+      {
+        "kind": "item",
+        "text": "Contact Us"
+      },
+      {
+        "kind": "heading",
+        "text": "As the use of chemicals in consumer products continues to increase, health risks, particularly in products for children, are gaining industry attention. We help mitigate problems by providing a range of laboratory services for food safety testing and to help control the use of chemicals to the levels of control applied in your industry."
+      },
+      {
+        "kind": "heading",
+        "text": "Chemicals and the products made from them are everywhere. This is why the chemicals industry is such a huge business, as it is the heart of the modern global economy. In its most critical form, we see the chemicals industry transforming raw materials such as oil, natural gas, air, water, and metals into tens of thousands of finished products.\nIt goes without saying that the chemicals industry is also quite complex, as it is full of delicate equipment and at times contains logistics that are both difficult and dangerous at the same time."
+      },
+      {
+        "kind": "heading",
+        "text": "At Tanmiat El-hiate , as a leading testing, certification, verification and inspection company, we have the knowledge and experience to help meet environmental standards. We can help you train your staff so that they are more motivated, more productive and confident about their future careers. And if you need more staff for a particular project, we have a range of staff, from experienced operators to qualified scientists, available to assist you."
+      }
+    ]
+  },
+  {
+    "id": "1055",
+    "locale": "ar",
+    "group": "industries",
+    "title": "المواد الكيميائية",
+    "url": "https://thth.ly/%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%86%d8%a7%d8%b9%d8%a7%d8%aa/%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%af-%d8%a7%d9%84%d9%83%d9%8a%d9%85%d9%8a%d8%a7%d8%a6%d9%8a%d8%a9/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "المواد الكيميائية"
+      },
+      {
+        "kind": "item",
+        "text": "نبذة عن الشركة"
+      },
+      {
+        "kind": "item",
+        "text": "إجراءات السلامة"
+      },
+      {
+        "kind": "item",
+        "text": "اتصل بنا"
+      },
+      {
+        "kind": "heading",
+        "text": "مع استمرار تزايد استخدام المواد الكيميائية في المنتجات الاستهلاكية، أصبحت المخاطر الصحية، على الخصوص في المنتجات الخاصة بالأطفال، تحظى باهتمام الصناعة. إننا نساعد على التخفيف من المشكلات من خلال توفير مجموعة من خدمات المعامل لاختبار سلامة الأغذية وللمساعدة في التحكم في استخدام المواد الكيميائية حسب مستويات التحكم المطبقة في الصناعة الخاصة بك."
+      },
+      {
+        "kind": "heading",
+        "text": "تنتشر المواد الكيميائية والمنتجات التي يتم تصنيعها منها في كل مكان. ولهذا السبب فإن صناعة المواد الكيميائية تُعد من الأعمال الهائلة، حيث إنها تعتبر قلب الاقتصاد العالمي الحديث. وفي أكثر أشكالها أهمية، فإننا نرى صناعة المواد الكيميائية تؤدي إلى تحويل المواد الخام مثل النفط والغاز الطبيعي والهواء والماء والمعادن إلى عشرات الآلاف من المنتجات النهائية وغني عن القول أن صناعة المواد الكيميائية معقدة أيضًا بشكل كبير، حيث إنها عامرة بالمعدات الدقيقة وفي بعض الأحيان تحتوي على اللوجيستيات التي تتسم بالصعوبة والخطورة في نفس الوقت."
+      },
+      {
+        "kind": "heading",
+        "text": "في تنميات الحياة وبصفتنا شركة رائدة في مجالات الاختبارات والاعتماد والتحقق والفحص، فإننا لدينا المعرفة والخبرات اللازمة للمساعدة على الوفاء بالمعايير البيئية. ويمكننا أن نساعدك على تدريب فريق العمل لديك بحيث يصبح لديهم المزيد من الدوافع، وبحيث يصبحون أكثر إنتاجية وثقةً فيما يتعلق بالمستقبل المهني الخاص بهم. وإذا كنت في حاجة إلى المزيد من الموظفين لمشروع معين، فإننا لدينا مجموعة من الموظفين من المشغلين أصحاب الخبرة وحتى العلماء المؤهلين، وهم متوفرون لمساعدتك."
+      }
+    ]
+  },
+  {
+    "id": "4518",
+    "locale": "en",
+    "group": "industries",
+    "title": "Enviromental",
+    "url": "https://thth.ly/en/enviromental/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "The environment"
+      },
+      {
+        "kind": "item",
+        "text": "About company"
+      },
+      {
+        "kind": "item",
+        "text": "Safety procedures"
+      },
+      {
+        "kind": "item",
+        "text": "Contact Us"
+      },
+      {
+        "kind": "heading",
+        "text": "To help you improve your environmental reputation, manage risk and increase your business efficiency, our team of experts and talent guide you on everything from complying with environmental regulations to assessing your environmental performance. We support you with state-of-the-art lab analytics and knowledgeable advisors, as well as a comprehensive range of specialist environment and climate change services."
+      },
+      {
+        "kind": "heading",
+        "text": "Minimize your environmental impact and comply with legal obligations."
+      },
+      {
+        "kind": "heading",
+        "text": "The environment has become a top priority for governments, civil society and citizens, and its importance is growing in businesses and when making purchasing decisions, in addition to laws, standards and regulations all the time. As a result, no business can afford to take the environment for granted, whatever industry or field it operates in. In your activity, you must minimize your impact on the environment and protect it as much as possible."
+      },
+      {
+        "kind": "heading",
+        "text": "As the nation's leading expert in environmental studies, we provide testing, sampling, inspection, certification and verification as well as a comprehensive suite of specialized solutions to help you reduce your impact on the environment."
+      },
+      {
+        "kind": "heading",
+        "text": "We bring extensive knowledge of local, national and international standards to help your business comply and excel in the most innovative way possible, and we can assist you in every aspect of your environmental responsibilities."
+      }
+    ]
+  },
+  {
+    "id": "1047",
+    "locale": "ar",
+    "group": "industries",
+    "title": "البيئة",
+    "url": "https://thth.ly/%d8%a7%d9%84%d8%a8%d9%8a%d8%a6%d8%a9/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "البيئة"
+      },
+      {
+        "kind": "item",
+        "text": "نبذة عن الشركة"
+      },
+      {
+        "kind": "item",
+        "text": "إجراءات السلامة"
+      },
+      {
+        "kind": "item",
+        "text": "اتصل بنا"
+      },
+      {
+        "kind": "heading",
+        "text": "لمساعدتك على تحسين سمعتك البيئية وإدارة المخاطر وزيادة كفاءة الأعمال لديك، فإن فريق من الخبراء والكفاءات توفر لك الإرشادات في كل شيء من الالتزام باللوائح البيئية وحتى تقييم الأداء البيئي. إننا نوفر لك الدعم من خلال تحليلات المعامل الحديثة للغاية والمستشارين أصحاب المعرفة، بالإضافة إلى مجموعة شاملة من خدمات البيئة وتغير المناخ المتخصصة."
+      },
+      {
+        "kind": "heading",
+        "text": "قم بتقليل التأثير على البيئة والتزم بالالتزامات القانونية."
+      },
+      {
+        "kind": "heading",
+        "text": "اصبحت البيئة في قمة أولويات الحكومات والمجتمع المدني والمواطنين، وتتزايد أهميتها في الأعمال وعند اتخاذ قرارات الشراء، بالإضافة إلى القوانين والمعايير واللوائح طوال الوقت، ونتيجة لذلك، لا تتحمل أية أعمال أن تعتبر أن البيئة أمر مفروغ منه، مهما كانت الصناعة التي تعمل بها أو مجال النشاط الخاص بك، يجب أن تقلل من تأثيرك على البيئة وحمايتها قدر الإمكان."
+      },
+      {
+        "kind": "heading",
+        "text": "بصفتنا الخبير الرائد على الصعيد المحليفي الدراسات البيئية، فإننا نوفر الاختبار والعينات والفحص والاعتماد والتحقق بالإضافة إلى مجموعة شاملة من الحلول المتخصصة لمساعدتك على التقليل من تأثيرك على البيئة."
+      },
+      {
+        "kind": "heading",
+        "text": "كما أننا نوفر معرفة مكثفة فيما يتعلق بالمعايير المحلية والقومية والدولية لمساعدة أعمالك على الالتزام والتفوق بأفضل طريقة إبداعية ممكن، ويمكننا أن نساعدك في كل وجه من أوجه المسؤوليات البيئية الخاصة بك."
+      }
+    ]
+  },
+  {
+    "id": "4785",
+    "locale": "en",
+    "group": "industries",
+    "title": "Agriculture and food",
+    "url": "https://thth.ly/en/your-industry/agriculture-and-food/",
+    "blocks": [
+      {
+        "kind": "item",
+        "text": "About company"
+      },
+      {
+        "kind": "item",
+        "text": "Safety procedures"
+      },
+      {
+        "kind": "item",
+        "text": "Contact Us"
+      },
+      {
+        "kind": "heading",
+        "text": "As food commodities move from the field to your table, they need care, tracking and safety. We provide stand-alone or integrated solutions to assist organizations involved in agrochemicals, grains, biofuels, fertilizers, farm equipment and supplies, finance and insurance industries, warehousing, processing facilities and logistics construction, new product preparation for market and processed food products."
+      },
+      {
+        "kind": "p",
+        "text": "The suite of cost-effective solutions includes strategic data collection and data management, audits and certifications, testing and analytical services, inspection and technical validation solutions, consulting and training. We can help to continuously improve the culture of safety, quality and sustainable development."
+      },
+      {
+        "kind": "heading",
+        "text": "Our method of providing services is consistent, as it is based on a group of experts in the world."
+      }
+    ]
+  },
+  {
+    "id": "1043",
+    "locale": "ar",
+    "group": "industries",
+    "title": "الزراعة والطعام",
+    "url": "https://thth.ly/%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%86%d8%a7%d8%b9%d8%a7%d8%aa/%d8%a7%d9%84%d8%b2%d8%b1%d8%a7%d8%b9%d8%a9-%d9%88%d8%a7%d9%84%d8%b7%d8%b9%d8%a7%d9%85/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "الزراعة والطعام"
+      },
+      {
+        "kind": "item",
+        "text": "نبذة عن الشركة"
+      },
+      {
+        "kind": "item",
+        "text": "إجراءات السلامة"
+      },
+      {
+        "kind": "item",
+        "text": "اتصل بنا"
+      },
+      {
+        "kind": "heading",
+        "text": "مع انتقال السلع الغذائية من الحقل إلى مائدتك، فإنها تحتاج إلى العناية والتتبع والسلامة. ونحن نوفر الحلول القائمة بذاتها أو المدمجة لمساعدة المنظمات المشتركة في مجالات الكيماويات الزراعية والحبوب وأنواع الوقود الحيوي والأسمدة ومعدات وإمدادات المزارع، وصناعات التمويل والتأمين، والتخزين، ومرافق المعالجة والإنشاءات اللوجيستية، وإعداد المنتجات الجديدة للأسواق والمنتجات الغذائية التي يتم تجهيزها."
+      },
+      {
+        "kind": "p",
+        "text": "تشتمل مجموعة الحلول الفعالة من ناحية التكلفة على تجميع البيانات الإستراتيجية وإدارة البيانات وعمليات المراجعة والشهادات، والاختبارات، والخدمات التحليلية، والفحص، وحلول التحقق الفنية، والاستشارات والتدريب. يمكننا المساعدة على تحسين ثقافة السلامة والجودة والتطوير المستدام بشكل مستمر."
+      },
+      {
+        "kind": "heading",
+        "text": "يتسم أسلوبنا في توفير الخدمات للعملاء بالتناسق، حيث يعتمد على مجموعة مستقلة من الخبراء في العالم."
+      }
+    ]
+  },
+  {
+    "id": "4575",
+    "locale": "en",
+    "group": "industries",
+    "title": "INDUSTRY",
+    "url": "https://thth.ly/en/your-industry/",
+    "blocks": []
+  },
+  {
+    "id": "1041",
+    "locale": "ar",
+    "group": "industries",
+    "title": "خدمات الصناعات",
+    "url": "https://thth.ly/%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%86%d8%a7%d8%b9%d8%a7%d8%aa/",
+    "blocks": []
+  },
+  {
+    "id": "4780",
+    "locale": "en",
+    "group": "services",
+    "title": "Other services",
+    "url": "https://thth.ly/en/services/other-services/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "Other services"
+      },
+      {
+        "kind": "item",
+        "text": "About company"
+      },
+      {
+        "kind": "item",
+        "text": "Safety procedures"
+      },
+      {
+        "kind": "item",
+        "text": "Contact Us"
+      },
+      {
+        "kind": "heading",
+        "text": "Tanmiyat Al-Hayat Company for Environmental and Archaeological Studies and Works provides all its services in tests, analyses, measurements, verification, calibration, and sub-grants to factories and companies."
+      },
+      {
+        "kind": "heading",
+        "text": "Include the following services :"
+      },
+      {
+        "kind": "item",
+        "text": "Environmental measurements work."
+      },
+      {
+        "kind": "item",
+        "text": "Tests and analyzes of water, raw materials and products."
+      },
+      {
+        "kind": "item",
+        "text": "Environmental impact assessment studies and environmental records."
+      },
+      {
+        "kind": "item",
+        "text": "Grant and audit work."
+      }
+    ]
+  },
+  {
+    "id": "1037",
+    "locale": "ar",
+    "group": "services",
+    "title": "خدمات أخرى",
+    "url": "https://thth.ly/%d8%ae%d8%af%d9%85%d8%a7%d8%aa%d9%86%d8%a7/%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d9%84%d9%84%d8%ba%d9%8a%d8%b1/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "خدمات اخرى"
+      },
+      {
+        "kind": "item",
+        "text": "نبذة عن الشركة"
+      },
+      {
+        "kind": "item",
+        "text": "إجراءات السلامة"
+      },
+      {
+        "kind": "item",
+        "text": "اتصل بنا"
+      },
+      {
+        "kind": "heading",
+        "text": "تقدم شركة تنميات الحياة للدراسات والأعمال البيئية والأثرية كل خدماتها فى الاختبارات والتحاليل والقياسات والتحقق والمعايرة والمنح من الباطن للمصانع والشركات"
+      },
+      {
+        "kind": "heading",
+        "text": "تشمل الخدمات التالية:"
+      },
+      {
+        "kind": "item",
+        "text": "اعمال القياسات البيئية"
+      },
+      {
+        "kind": "item",
+        "text": "اختبارات وتحاليل المياه والمواد الخام والمنتجات"
+      },
+      {
+        "kind": "item",
+        "text": "دراسات تقييم الاثر البيئى والسجلات البيئية"
+      },
+      {
+        "kind": "item",
+        "text": "اعمال المنح والتدقيق"
+      }
+    ]
+  },
+  {
+    "id": "4773",
+    "locale": "en",
+    "group": "services",
+    "title": "Engineering inspection and tests",
+    "url": "https://thth.ly/en/services/engineering-inspection-and-tests/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "Engineering inspection and tests"
+      },
+      {
+        "kind": "item",
+        "text": "About company"
+      },
+      {
+        "kind": "item",
+        "text": "Safety procedures"
+      },
+      {
+        "kind": "item",
+        "text": "Contact Us"
+      },
+      {
+        "kind": "heading",
+        "text": "Tanmiyat Al-Hayat Company for Environmental and Archaeological Studies and Works for Environmental Studies is one of the leading companies in providing integrated environmental and engineering solutions. It is a company accredited in this field by the Ministry of Environment and has the approval of the Ministry of Environment to conduct environmental studies. The company owns a laboratory for environmental and engineering measurements and analysis."
+      }
+    ]
+  },
+  {
+    "id": "1035",
+    "locale": "ar",
+    "group": "services",
+    "title": "التفتيش الهندسي والاختبارات",
+    "url": "https://thth.ly/%d8%ae%d8%af%d9%85%d8%a7%d8%aa%d9%86%d8%a7/%d8%a7%d9%84%d8%aa%d9%81%d8%aa%d9%8a%d8%b4-%d8%a7%d9%84%d9%87%d9%86%d8%af%d8%b3%d9%8a-%d9%88%d8%a7%d9%84%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1%d8%a7%d8%aa/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "التقتيش الهندسى والاختبارات"
+      },
+      {
+        "kind": "item",
+        "text": "نبذة عن الشركة"
+      },
+      {
+        "kind": "item",
+        "text": "إجراءات السلامة"
+      },
+      {
+        "kind": "item",
+        "text": "اتصل بنا"
+      },
+      {
+        "kind": "heading",
+        "text": "تعد شركة تنميات الحياة للدراسات والأعمال البيئية والأثرية للدراسات البيئية من الشركات الرائدة فى تقديم الحلول البيئية والهندسية المتكاملة وهي شركة معتمدة في هذا المجال من وزارة البيئة وحاصلة على موافقة وزارة البيئة لإجراء الدراسات البيئية وتمتلك الشركة معمل قياسات وتحاليل بيئية وهندسية."
+      }
+    ]
+  },
+  {
+    "id": "4776",
+    "locale": "en",
+    "group": "services",
+    "title": "Category",
+    "url": "https://thth.ly/en/services/category/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "Category"
+      },
+      {
+        "kind": "item",
+        "text": "About company"
+      },
+      {
+        "kind": "item",
+        "text": "Safety procedures"
+      },
+      {
+        "kind": "item",
+        "text": "Contact Us"
+      },
+      {
+        "kind": "heading",
+        "text": "Classification processes provide an opportunity for each economic establishment to develop its operational systems and create something like an early warning system for any defect that could lead to negative results for the establishment. These processes also contribute to raising the current and future production efficiency of the establishment."
+      },
+      {
+        "kind": "heading",
+        "text": "Tanmiyat Al-Hayat Company for Environmental and Archaeological Studies and Works for Environmental Studies has a team specialized in classification work that continuously updates its information from these fields in order to provide our esteemed clients with results with a global degree of accuracy and modernity."
+      }
+    ]
+  },
+  {
+    "id": "1033",
+    "locale": "ar",
+    "group": "services",
+    "title": "التصنيف",
+    "url": "https://thth.ly/%d8%ae%d8%af%d9%85%d8%a7%d8%aa%d9%86%d8%a7/%d8%a7%d9%84%d8%aa%d8%b5%d9%86%d9%8a%d9%81/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "التصنيف"
+      },
+      {
+        "kind": "item",
+        "text": "نبذة عن الشركة"
+      },
+      {
+        "kind": "item",
+        "text": "إجراءات السلامة"
+      },
+      {
+        "kind": "item",
+        "text": "اتصل بنا"
+      },
+      {
+        "kind": "heading",
+        "text": "تتيح عمليات التصنيف الفرصة لكل منشأه اقتصادية بأن تطور أنظمتها التشغيلية وتصنع ما يشبه نظام الإنذار المبكر لأي خلل ممكن أن يؤدي إلى نتائج سلبية على المنشأة، كما وتساهم هذه العمليات في رفع الكفاءة الإنتاجية الحالية والمستقبلية للمنشأة."
+      },
+      {
+        "kind": "heading",
+        "text": "تمتلك شركة تنميات الحياة للدراسات والأعمال البيئية والأثرية للدراسات البيئة فريق متخصص بأعمال التصنيف يقوم وبشكل متواصل على تحديث معلوماته من هذه المجالات حتى تضحي لعملائنا الكرام نتائج على درجة عالمية من الدقة والحداثة."
+      }
+    ]
+  },
+  {
+    "id": "4765",
+    "locale": "en",
+    "group": "services",
+    "title": "Audit and evaluation",
+    "url": "https://thth.ly/en/services/audit-and-evaluation/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "Audit and evaluation"
+      },
+      {
+        "kind": "item",
+        "text": "About company"
+      },
+      {
+        "kind": "item",
+        "text": "Safety procedures"
+      },
+      {
+        "kind": "item",
+        "text": "Contact Us"
+      },
+      {
+        "kind": "heading",
+        "text": "Audit and evaluation processes provide an opportunity for each economic establishment to develop its operational systems and create something like an early warning system for any defect that could lead to negative results for the establishment. These processes also contribute to raising the current and future production efficiency of the establishment."
+      },
+      {
+        "kind": "heading",
+        "text": "Tanmiyat Al-Hayat Company for Environmental and Archaeological Studies and Works for Environmental Studies has the necessary experience and competencies to help implement review and evaluation systems in line with general trends and environmental, regional and global standards adopted in these areas."
+      },
+      {
+        "kind": "heading",
+        "text": "pivot words"
+      },
+      {
+        "kind": "item",
+        "text": "Administrative review."
+      },
+      {
+        "kind": "item",
+        "text": "Pollution audit."
+      },
+      {
+        "kind": "item",
+        "text": "Waste checking."
+      },
+      {
+        "kind": "item",
+        "text": "Environmental Impact Assessment."
+      },
+      {
+        "kind": "item",
+        "text": "Review environmental regulations."
+      },
+      {
+        "kind": "item",
+        "text": "Environmental risk assessment."
+      },
+      {
+        "kind": "item",
+        "text": "Environmental impact assessment on beaches."
+      }
+    ]
+  },
+  {
+    "id": "1029",
+    "locale": "ar",
+    "group": "services",
+    "title": "التدقيق والتقييم",
+    "url": "https://thth.ly/%d8%ae%d8%af%d9%85%d8%a7%d8%aa%d9%86%d8%a7/%d8%a7%d9%84%d8%aa%d8%af%d9%82%d9%8a%d9%82-%d9%88%d8%a7%d9%84%d8%aa%d9%82%d9%8a%d9%8a%d9%85/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "التدقيق والتقييم"
+      },
+      {
+        "kind": "item",
+        "text": "نبذة عن الشركة"
+      },
+      {
+        "kind": "item",
+        "text": "إجراءات السلامة"
+      },
+      {
+        "kind": "item",
+        "text": "اتصل بنا"
+      },
+      {
+        "kind": "heading",
+        "text": "تتيح عمليات التدقيق والتقييم الفرصة لكل منشأه اقتصادية بأن تطور أنظمتها التشغيلية وتصنع ما يشبه نظام الإنذار المبكر لأي خلل ممكن أن يؤدي إلى نتائج سلبية على المنشأة، كما تساهم هذه العمليات في رفع الكفاءة الإنتاجية الحالية والمستقبلية للمنشأة."
+      },
+      {
+        "kind": "heading",
+        "text": "تمتلك شركة تنميات الحياة للدراسات والأعمال البيئية والأثرية للدراسات البيئية الخبرات والكفاءات اللازمة للمساعدة على تطبيق نظم المراجعة والتقييم بما يتلاءم مع التوجهات العامة والمعايير البيئية والإقليمية والعالمية المعتمدة في هذا مجالات."
+      },
+      {
+        "kind": "heading",
+        "text": "كلمات محورية"
+      },
+      {
+        "kind": "item",
+        "text": "المراجعة الإدارية."
+      },
+      {
+        "kind": "item",
+        "text": "تدقيق التلوث."
+      },
+      {
+        "kind": "item",
+        "text": "تدقيق المخلفات."
+      },
+      {
+        "kind": "item",
+        "text": "تقييم التأثيرات البيئية."
+      },
+      {
+        "kind": "item",
+        "text": "مراجعة اللوائح البيئية."
+      },
+      {
+        "kind": "item",
+        "text": "تقييم المخاطر البيئية."
+      },
+      {
+        "kind": "item",
+        "text": "تقييم التأثيرات البيئية على الشواطئ."
+      }
+    ]
+  },
+  {
+    "id": "4763",
+    "locale": "en",
+    "group": "services",
+    "title": "Tests and analysis",
+    "url": "https://thth.ly/en/services/tests-and-analysis/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "Tests and analysis"
+      },
+      {
+        "kind": "item",
+        "text": "About company"
+      },
+      {
+        "kind": "item",
+        "text": "Safety procedures"
+      },
+      {
+        "kind": "item",
+        "text": "Contact Us"
+      },
+      {
+        "kind": "heading",
+        "text": "Tanmiyat Al-Hayat Company for Environmental and Archaeological Studies and Works provides testing and analysis services for various industries, including testing and analysis of materials, water, etc."
+      }
+    ]
+  },
+  {
+    "id": "1027",
+    "locale": "ar",
+    "group": "services",
+    "title": "الاختبارات والتحليل",
+    "url": "https://thth.ly/%d8%ae%d8%af%d9%85%d8%a7%d8%aa%d9%86%d8%a7/%d8%a7%d9%84%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d8%aa%d8%ad%d9%84%d9%8a%d9%84/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "الاختبارات والتحليل"
+      },
+      {
+        "kind": "item",
+        "text": "نبذة عن الشركة"
+      },
+      {
+        "kind": "item",
+        "text": "إجراءات السلامة"
+      },
+      {
+        "kind": "item",
+        "text": "اتصل بنا"
+      },
+      {
+        "kind": "heading",
+        "text": "تقدم شركة تنميات الحياة للدراسات والأعمال البيئية والأثرية خدمات الاختبارات والتحاليل لمختلف الصناعات من اختبارات وتحاليل المواد والمياه وغيرها."
+      }
+    ]
+  },
+  {
+    "id": "4759",
+    "locale": "en",
+    "group": "services",
+    "title": "Calibration and verification",
+    "url": "https://thth.ly/en/services/calibration-and-verification/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "Calibration and verification"
+      },
+      {
+        "kind": "item",
+        "text": "About company"
+      },
+      {
+        "kind": "item",
+        "text": "Safety procedures"
+      },
+      {
+        "kind": "item",
+        "text": "Contact Us"
+      },
+      {
+        "kind": "heading",
+        "text": "Tanmiyat Al-Hayat Company for Environmental and Archaeological Studies and Works for Environmental Studies is one of the leading companies in providing integrated environmental and engineering solutions. The company is accredited as an expert house and consulting office by the Ministry of Environment and has the approval of the Ministry of Environment for environmental studies of all kinds. It owns a laboratory for environmental measurements, water sample analysis, and calibration work for devices. Measurement according to international standards"
+      }
+    ]
+  },
+  {
+    "id": "1025",
+    "locale": "ar",
+    "group": "services",
+    "title": "المعايرة والتحقق",
+    "url": "https://thth.ly/%d8%ae%d8%af%d9%85%d8%a7%d8%aa%d9%86%d8%a7/%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d9%8a%d8%b1%d8%a9-%d9%88%d8%a7%d9%84%d8%aa%d8%ad%d9%82%d9%82/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "المعايرة والتحقق"
+      },
+      {
+        "kind": "item",
+        "text": "نبذة عن الشركة"
+      },
+      {
+        "kind": "item",
+        "text": "إجراءات السلامة"
+      },
+      {
+        "kind": "item",
+        "text": "اتصل بنا"
+      },
+      {
+        "kind": "heading",
+        "text": "تعد شركة تنميات الحياة للدراسات والأعمال البيئية والأثرية للدراسات البيئة من الشركات الرائدة فى تقديم الحلول البيئية والهندسية المتكامل، والشركة معتمدة بيت خبرة ومكتب استشارى من وزارة البيئة و حاصلة على موافقة وزارة البيئة لاعمال الدراسات البيئية بأنواعها،وتمتلك معمل قياسات بيئية وتحليل عينات المياه واعمال المعايرة لأجهزة القياس طبقا للمواصفة العالمية."
+      }
+    ]
+  },
+  {
+    "id": "4757",
+    "locale": "en",
+    "group": "services",
+    "title": "training",
+    "url": "https://thth.ly/en/services/training/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "training"
+      },
+      {
+        "kind": "item",
+        "text": "About company"
+      },
+      {
+        "kind": "item",
+        "text": "Safety procedures"
+      },
+      {
+        "kind": "item",
+        "text": "Contact Us"
+      },
+      {
+        "kind": "heading",
+        "text": "Tanmiyat Al-Hayat Company for Environmental and Archaeological Studies and Works is proud of its management of an integrated training center concerned with training courses in the field of quality, environment, safety, occupational health, calibration work, tests, etc., and given the scarcity, if not the absence, of training centers in the field of the environment, we are proud to cover this field in all its details. The company uploads the courses available to it and constantly updates them on the company’s website, which are among the most important"
+      },
+      {
+        "kind": "heading",
+        "text": "Statement of the most important courses that the company's experts can implement:"
+      },
+      {
+        "kind": "heading",
+        "text": "First: In the field of air pollution:"
+      },
+      {
+        "kind": "heading",
+        "text": "1. Principles and Fundamentals of the Atmosphere."
+      },
+      {
+        "kind": "heading",
+        "text": "2. Air pollutants and their environmental and health effects."
+      },
+      {
+        "kind": "heading",
+        "text": "3. Sources of air pollutants emission in the oil industries."
+      },
+      {
+        "kind": "heading",
+        "text": "4. Environmental legislation related to air pollution."
+      },
+      {
+        "kind": "heading",
+        "text": "5. Methods for measuring industrial emissions and monitoring air quality."
+      },
+      {
+        "kind": "heading",
+        "text": "6. Spread of air pollutants and monitoring techniques."
+      },
+      {
+        "kind": "heading",
+        "text": "7. Methods of treatment and control of air pollutants."
+      },
+      {
+        "kind": "heading",
+        "text": "Second: Marine Pollution:"
+      },
+      {
+        "kind": "heading",
+        "text": "1. Fundamentals of marine physics and chemistry"
+      },
+      {
+        "kind": "heading",
+        "text": "2. Marine environment pollutants and their environmental and health effects."
+      },
+      {
+        "kind": "heading",
+        "text": "3. Sources of marine pollution in the oil industries"
+      },
+      {
+        "kind": "heading",
+        "text": "4. Environmental legislation related to sea pollution."
+      },
+      {
+        "kind": "heading",
+        "text": "5. Methods of collecting and analyzing samples from the marine environment."
+      },
+      {
+        "kind": "heading",
+        "text": "6. The spread of pollutants in the marine environment and monitoring techniques."
+      },
+      {
+        "kind": "heading",
+        "text": "7. Methods of treatment and control of marine pollution."
+      },
+      {
+        "kind": "heading",
+        "text": "Third: Soil pollution (in areas of industrial operations):"
+      },
+      {
+        "kind": "heading",
+        "text": "1. Soil physical, biological and chemical basics, soil pollutants: their sources and environmental and health effects"
+      },
+      {
+        "kind": "heading",
+        "text": "2. Sources of soil pollution in the oil industries and the physical, biological and chemical bases of treatment processes."
+      },
+      {
+        "kind": "heading",
+        "text": "3. Environmental legislation related to soil pollution, methods of collecting soil samples and conducting field and laboratory tests on them"
+      },
+      {
+        "kind": "heading",
+        "text": "4. Methods of treatment and control of pollutants in polluted soils and the modern techniques used in them"
+      },
+      {
+        "kind": "heading",
+        "text": "Fourth: industrial waste"
+      },
+      {
+        "kind": "heading",
+        "text": "1. Liquid waste from industry"
+      },
+      {
+        "kind": "heading",
+        "text": "2. Solid waste from industry"
+      },
+      {
+        "kind": "heading",
+        "text": "3. Methods of sampling and assessment of environmental damage resulting from industrial waste."
+      },
+      {
+        "kind": "heading",
+        "text": "4. Techniques for monitoring, measuring and dealing with hazardous waste."
+      },
+      {
+        "kind": "heading",
+        "text": "5. Methods of safe handling, treatment and disposal of waste resulting from industrial operations."
+      },
+      {
+        "kind": "heading",
+        "text": "Fifth: Environmental Risk Assessment:"
+      },
+      {
+        "kind": "heading",
+        "text": "1. The impact of industrial life on the environment"
+      },
+      {
+        "kind": "heading",
+        "text": "2. Environmental scanning skills and environmental assessment methods"
+      },
+      {
+        "kind": "heading",
+        "text": "3. External Relations Protection Technology"
+      },
+      {
+        "kind": "heading",
+        "text": "4. Planning for safety, health and the environment to protect industrial facilities"
+      },
+      {
+        "kind": "heading",
+        "text": "5. Prevention, control, risk monitoring and accident analysis"
+      },
+      {
+        "kind": "heading",
+        "text": "6. Environmental management in work areas."
+      },
+      {
+        "kind": "heading",
+        "text": "7. Rehabilitation of environmental systems and its role in reducing the environmental impacts of industry"
+      },
+      {
+        "kind": "heading",
+        "text": "Sixth: Other courses can be given independently"
+      },
+      {
+        "kind": "heading",
+        "text": "1. Media and environmental disclosure and spreading awareness of environmental challenges and sustainable development."
+      },
+      {
+        "kind": "heading",
+        "text": "2. A course in environmental legislation and monitoring violations."
+      },
+      {
+        "kind": "heading",
+        "text": "3. Writing and preparing various environmental reports"
+      },
+      {
+        "kind": "heading",
+        "text": "4. A course on quality control of analyzes and laboratory techniques in the industrial sector"
+      },
+      {
+        "kind": "heading",
+        "text": "5. Improving energy efficiency in the industrial sector."
+      },
+      {
+        "kind": "heading",
+        "text": "6. Integrated Management System Course (Quality, Environment, Safety and Occupational Health)"
+      },
+      {
+        "kind": "heading",
+        "text": "7. Technology of treating liquid waste using porous membranes."
+      },
+      {
+        "kind": "heading",
+        "text": "8. A course on environmental sustainability, community service or social responsibility."
+      },
+      {
+        "kind": "heading",
+        "text": "9. Applications of statistical methods using computer programs and their use in interpreting and documenting results."
+      },
+      {
+        "kind": "heading",
+        "text": "10. Principles and principles of assessment, review and evaluation of environmental impacts"
+      },
+      {
+        "kind": "heading",
+        "text": "11. Environmental management systems, and steps to obtain ISO certification."
+      },
+      {
+        "kind": "heading",
+        "text": "12. Responding to environmental pollution incidents within the framework of an emergency plan"
+      },
+      {
+        "kind": "heading",
+        "text": "13. Fundamentals of industrial safety management"
+      },
+      {
+        "kind": "heading",
+        "text": "14. Occupational Safety and Health Administration"
+      },
+      {
+        "kind": "heading",
+        "text": "15. OHSAS 18001 Occupational Safety and Health Systems"
+      },
+      {
+        "kind": "heading",
+        "text": "16. Industrial safety and loss prevention"
+      },
+      {
+        "kind": "heading",
+        "text": "17. Safety in industrial sites"
+      },
+      {
+        "kind": "heading",
+        "text": "18. Safety in handling chemicals"
+      },
+      {
+        "kind": "heading",
+        "text": "19. Safety management and risk identification"
+      },
+      {
+        "kind": "heading",
+        "text": "20. Studying and analyzing accidents"
+      },
+      {
+        "kind": "heading",
+        "text": "21. Storage, handling and transportation of hazardous materials"
+      },
+      {
+        "kind": "heading",
+        "text": "22. Emergency management"
+      },
+      {
+        "kind": "heading",
+        "text": "23. Microbiology and industrial processes, including: principles of practical and theoretical microbiology, techniques for using microorganisms in monitoring and treating environmental pollution resulting from industrial processes (isolation, classification and study of characteristics)."
+      },
+      {
+        "kind": "heading",
+        "text": "24. Using computer simulation programs for the spread of pollutants in calculating the extent of the spread of various pollutants in the environment and their concentrations at any point and in any location."
+      },
+      {
+        "kind": "heading",
+        "text": "25. The use of computer simulation programs for industrial processes in calculating the quantities of pollutants and emissions resulting from them using the Aspen HYSYS program and using it to evaluate environmental emissions."
+      }
+    ]
+  },
+  {
+    "id": "1023",
+    "locale": "ar",
+    "group": "services",
+    "title": "التدريب",
+    "url": "https://thth.ly/%d8%ae%d8%af%d9%85%d8%a7%d8%aa%d9%86%d8%a7/%d8%a7%d9%84%d8%aa%d8%af%d8%b1%d9%8a%d8%a8/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "التدريب"
+      },
+      {
+        "kind": "item",
+        "text": "نبذة عن الشركة"
+      },
+      {
+        "kind": "item",
+        "text": "إجراءات السلامة"
+      },
+      {
+        "kind": "item",
+        "text": "اتصل بنا"
+      },
+      {
+        "kind": "heading",
+        "text": "تفتخر شركة تنميات الحياة للدراسات والأعمال البيئية والأثرية بإداراتها لمركز تدريبي متكامل يعني بالدورات التدريبية في مجال الجودة والبيئة والسلامة والصحة المهنية واعمال المعايرة والاختبارات وغيرها، ونظرا لقلة ان لم يكن انعدام مراكز التدريب في مجال البيئة فإننا نفتخر بتغطية هذا المجال بكل تفاصيله. تقوم الشركة برفع الدورات المتوفرة لديها وتحديثها باستمرار علي موقع الشركة والتي من أهمها:"
+      },
+      {
+        "kind": "heading",
+        "text": "بيان بأهم الدورات التي يمكن لخبراء الشركة تنفيذها:"
+      },
+      {
+        "kind": "heading",
+        "text": "أولا : في مجال تلوث الهواء :"
+      },
+      {
+        "kind": "heading",
+        "text": "1. مبادئ واساسيات الغلاف الجوي."
+      },
+      {
+        "kind": "heading",
+        "text": "2. ملوثات الهواء وتأثيراتها البيئية والصحية."
+      },
+      {
+        "kind": "heading",
+        "text": "3. مصادر انبعاث ملوثات الهواء في الصناعات النفطية."
+      },
+      {
+        "kind": "heading",
+        "text": "4. التشريعات البيئية ذات العلاقة بتلوث الهواء."
+      },
+      {
+        "kind": "heading",
+        "text": "5. طرق قياس الانبعاثات الصناعية ومراقبة جودة الهواء."
+      },
+      {
+        "kind": "heading",
+        "text": "6. انتشار ملوثات الهواء وتقنيات المراقبة."
+      },
+      {
+        "kind": "heading",
+        "text": "7. طرق المعالجة والسيطرة على ملوثات الهواء."
+      },
+      {
+        "kind": "heading",
+        "text": "ثانيا: التلوث البحري :"
+      },
+      {
+        "kind": "heading",
+        "text": "1. اساسيات فيزياء وكيمياء البحار"
+      },
+      {
+        "kind": "heading",
+        "text": "2. ملوثات البيئة البحرية وتأثيراتها البيئية والصحية"
+      },
+      {
+        "kind": "heading",
+        "text": "3. مصادر التلوث البحري في الصناعات النفطية"
+      },
+      {
+        "kind": "heading",
+        "text": "4. التشريعات البيئية ذات العلاقة بتلوث البحار"
+      },
+      {
+        "kind": "heading",
+        "text": "5. طرق تجميع العينات من البيئة البحرية وتحليلها."
+      },
+      {
+        "kind": "heading",
+        "text": "6. انتشار الملوثات في البيئة البحرية وتقنيات المراقبة."
+      },
+      {
+        "kind": "heading",
+        "text": "7. طرق المعالجة والسيطرة على التلوث البحري."
+      },
+      {
+        "kind": "heading",
+        "text": "ثالثا: تلوث التربة (في مناطق العمليات الصناعية):"
+      },
+      {
+        "kind": "heading",
+        "text": "1. اساسيات الفيزيائية، البيولوجية والكيميائية للتربة، ملوثات التربة: مصادرها وتأثيراتها البيئية والصحية"
+      },
+      {
+        "kind": "heading",
+        "text": "2. مصادر تلوث التربة في الصناعات النفطية والاسس الفيزيائية، البيولوجية والكيميائية لعمليات المعالجة."
+      },
+      {
+        "kind": "heading",
+        "text": "3. التشريعات البيئية ذات العلاقة بتلوث التربة وطرق تجميع عينات التربة واجراء الاختبارات الحقلية والمعملية عليها"
+      },
+      {
+        "kind": "heading",
+        "text": "4. طرق المعالجة والسيطرة على للملوثات في الترب الملوثة والتقنيات الحديثة المستخدمة فيها"
+      },
+      {
+        "kind": "heading",
+        "text": "رابعا: المخلفات الصناعية"
+      },
+      {
+        "kind": "heading",
+        "text": "1. المخلفات السائلة الناتجة عن الصناعة"
+      },
+      {
+        "kind": "heading",
+        "text": "2. المخلفات الصلبة الناتجة عن الصناعة"
+      },
+      {
+        "kind": "heading",
+        "text": "3. طرق اخذ العينات وتقييم الاضرار البيئية الناتجة عن المخلفات الصناعية."
+      },
+      {
+        "kind": "heading",
+        "text": "4. تقنيات الرصد والقياس والتعامل مع النفايات الخطرة."
+      },
+      {
+        "kind": "heading",
+        "text": "5. طرق المناولة والمعالجة والتخلص الامن من المخلفات الناتجة عن العمليات الصناعية."
+      },
+      {
+        "kind": "heading",
+        "text": "خامسا : تقييم المخاطر البيئية :"
+      },
+      {
+        "kind": "heading",
+        "text": "1. أثر الحياة الصناعية على البيئة"
+      },
+      {
+        "kind": "heading",
+        "text": "2. مهارات المسح البيئي وطرق تقييم الوضع البيئي"
+      },
+      {
+        "kind": "heading",
+        "text": "3. تكنولوجيا حماية البيئة ومنع الخسائر"
+      },
+      {
+        "kind": "heading",
+        "text": "4. تخطيط السلامة والصحة والبيئة لحماية المنشآت الصناعية"
+      },
+      {
+        "kind": "heading",
+        "text": "5. الوقاية والسيطرة ورصد المخاطر وتحليل الحوادث"
+      },
+      {
+        "kind": "heading",
+        "text": "6. الإدارة البيئية في مناطق العمل."
+      },
+      {
+        "kind": "heading",
+        "text": "7. إعادة تهيئة النظم البيئية ودوره في الحد من التأثيرات البيئية للصناعة"
+      },
+      {
+        "kind": "heading",
+        "text": "سادسا: دورات أخرى يمكن ان تعطى بشكل مستقل"
+      },
+      {
+        "kind": "heading",
+        "text": "1. الإعلام والافصاح البيئي ونشر الوعي بالتحديات البيئية والتنمية المستدامة."
+      },
+      {
+        "kind": "heading",
+        "text": "2. دورة في التشريعات البيئية ورصد المخالفات."
+      },
+      {
+        "kind": "heading",
+        "text": "3. كتابة وإعداد التقارير البيئية المختلفة"
+      },
+      {
+        "kind": "heading",
+        "text": "4. دورة ضبط جودة التحاليل وتقنيات المختبرات في قطاع الصناعة"
+      },
+      {
+        "kind": "heading",
+        "text": "5. تحسين كفاءة الطاقة بالقطاع الصناعي."
+      },
+      {
+        "kind": "heading",
+        "text": "6. دورة نظام الإدارة المتكامل (الجودة والبيئة والسلامة والصحة المهنية)"
+      },
+      {
+        "kind": "heading",
+        "text": "7. تقنية معالجة المخلفات السائلة باستخدام الاغشية المسامية."
+      },
+      {
+        "kind": "heading",
+        "text": "8. دورة حول الاستدامة البيئية وخدمة المجتمع او المسئولية المجتمعية."
+      },
+      {
+        "kind": "heading",
+        "text": "9. تطبيقات الطرق الإحصائية باستخدام البرامج الحاسوبية واستخدامها في تفسير وتوثيق النتائج."
+      },
+      {
+        "kind": "heading",
+        "text": "10. مبادئ واساسيات تقييم ومراجعة وتقويم الاثار البيئية"
+      },
+      {
+        "kind": "heading",
+        "text": "11. نظم إدارة البيئة، وخطوات الحصول على شهادة الايزو."
+      },
+      {
+        "kind": "heading",
+        "text": "12. الاستجابة لحوادث التلوث البيئي في إطار خطة طوارئ"
+      },
+      {
+        "kind": "heading",
+        "text": "13. أساسيات إدارة السلامة الصناعية"
+      },
+      {
+        "kind": "heading",
+        "text": "14. إدارة السلامة والصحة المهنية"
+      },
+      {
+        "kind": "heading",
+        "text": "15. نظم السلامة والصحة المهنية OHSAS 18001"
+      },
+      {
+        "kind": "heading",
+        "text": "16. السلامة الصناعية ومنع الخسائر"
+      },
+      {
+        "kind": "heading",
+        "text": "17. السلامة في المواقع الصناعية"
+      },
+      {
+        "kind": "heading",
+        "text": "18. السلامة في تداول المواد الكيميائية"
+      },
+      {
+        "kind": "heading",
+        "text": "19. إدارة السلامة وتحديد المخاطر"
+      },
+      {
+        "kind": "heading",
+        "text": "20. دراسة وتحليل الحوادث"
+      },
+      {
+        "kind": "heading",
+        "text": "21. تخزين ومناولة ونقل المواد الخطرة"
+      },
+      {
+        "kind": "heading",
+        "text": "22. إدارة حالات الطوارئ"
+      },
+      {
+        "kind": "heading",
+        "text": "23. الاحياء الدقيقة والعمليات الصناعية وتشمل: مبادئ علم الاحياء الدقيقة العملي والنظري، تقنيات استخدام الاحياء الدقيقة في مراقبة ومعالجة التلوث البيئي الناتج عن العمليات الصناعية (العزل، التصنيف ودراسة الخصائص)."
+      },
+      {
+        "kind": "heading",
+        "text": "24. استخدام برامج المحاكاة الحاسوبية لانتشار الملوثات في حساب ممدى انتشار الملوثات المختلفة في البيئة وتراكيزها عند أي نقطة وفي أي موقع."
+      },
+      {
+        "kind": "heading",
+        "text": "25. استخدام برامج المحاكاة الحاسوبية للعمليات الصناعية في حساب كميات الملوثات والانبعاثات الناتجة عنها باستخدام برنامج أسبن هايسيزHYSYSواستخدامه لتقييم الانبعاثات البيئية."
+      }
+    ]
+  },
+  {
+    "id": "4750",
+    "locale": "en",
+    "group": "services",
+    "title": "Services, studies and the environment",
+    "url": "https://thth.ly/en/services/services-studies-and-the-environment/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "Services, studies and the environment"
+      },
+      {
+        "kind": "item",
+        "text": "About company"
+      },
+      {
+        "kind": "item",
+        "text": "Safety procedures"
+      },
+      {
+        "kind": "item",
+        "text": "Contact Us"
+      },
+      {
+        "kind": "heading",
+        "text": "Services and solutions of Tanmiyat Al-Hayat Company for environmental and archaeological studies and works for environmental studies"
+      },
+      {
+        "kind": "heading",
+        "text": "Tanmiyat Al-Hayat Company for Environmental Studies is one of the specialized and leading companies in providing integrated environmental and engineering solutions. The company is accredited as an expert house and consulting office by the Ministry of Environment and has the approval of the Ministry of Environment. It owns an accredited environmental measurements laboratory, analysis of water samples, pressure tests, pipes, safety valves, hoses, etc. Here is a statement of the environmental work that it undertakes. The company does it"
+      },
+      {
+        "kind": "item",
+        "text": "Environmental consulting and services:"
+      },
+      {
+        "kind": "item",
+        "text": "Environmental impact assessment studies"
+      },
+      {
+        "kind": "item",
+        "text": "Environmental measurements and monitoring (air - water - soil)"
+      },
+      {
+        "kind": "item",
+        "text": "outdoor air measurements"
+      },
+      {
+        "kind": "item",
+        "text": "Surveying and measuring dust and asbestos"
+      },
+      {
+        "kind": "item",
+        "text": "Conducting microbiological tests and swabs"
+      },
+      {
+        "kind": "item",
+        "text": "Measuring occupational health and exposure to work environment indicators"
+      },
+      {
+        "kind": "item",
+        "text": "Preparing and reviewing environmental records and records of hazardous materials and waste"
+      },
+      {
+        "kind": "item",
+        "text": "Solutions, design, supervision and implementation of industrial wastewater treatment plants"
+      },
+      {
+        "kind": "item",
+        "text": "Disinfection of drinking water tanks"
+      },
+      {
+        "kind": "item",
+        "text": "Modeling air and noise pollutants"
+      },
+      {
+        "kind": "item",
+        "text": "Quantitative risk assessment"
+      },
+      {
+        "kind": "item",
+        "text": "Environmental measurements, analysis of drinking water and drainage samples, and soil analyzes, including:"
+      },
+      {
+        "kind": "item",
+        "text": "thermal stress"
+      },
+      {
+        "kind": "item",
+        "text": "inhaled particles"
+      },
+      {
+        "kind": "item",
+        "text": "suspended particles"
+      },
+      {
+        "kind": "item",
+        "text": "luminous intensity"
+      },
+      {
+        "kind": "item",
+        "text": "vibrations"
+      },
+      {
+        "kind": "item",
+        "text": "Welding fumes"
+      },
+      {
+        "kind": "item",
+        "text": "Work environment gases"
+      },
+      {
+        "kind": "item",
+        "text": "Volatile organic compounds"
+      },
+      {
+        "kind": "item",
+        "text": "Measurement of gases in enclosed spaces"
+      },
+      {
+        "kind": "item",
+        "text": "temperature"
+      },
+      {
+        "kind": "item",
+        "text": "Soil tests"
+      },
+      {
+        "kind": "item",
+        "text": "Humidity"
+      },
+      {
+        "kind": "item",
+        "text": "Water analysis (drinking - sewage - industrial drainage)"
+      },
+      {
+        "kind": "item",
+        "text": "The speed and direction of the air"
+      },
+      {
+        "kind": "item",
+        "text": "Flue emissions (combustion and industrial)"
+      },
+      {
+        "kind": "item",
+        "text": "Vehicle exhaust"
+      },
+      {
+        "kind": "item",
+        "text": "ground resistance"
+      },
+      {
+        "kind": "item",
+        "text": "Thermal imaging of electrical panels"
+      },
+      {
+        "kind": "item",
+        "text": "Calibration, testing and validation"
+      },
+      {
+        "kind": "item",
+        "text": "Calibration of measuring devices (lengths - masses and scales - pressures - temperature - humidity - gases - flow - resistance - current - viscosity - torque)"
+      },
+      {
+        "kind": "item",
+        "text": "Testing and studying heat distribution, clean rooms, and checking the efficiency of equipment and systems"
+      },
+      {
+        "kind": "item",
+        "text": "Repair and maintenance of pressure devices and valves"
+      },
+      {
+        "kind": "item",
+        "text": "Consulting and training (occupational safety and health, environment and quality)"
+      },
+      {
+        "kind": "item",
+        "text": "Consulting and qualification of quality systems"
+      },
+      {
+        "kind": "item",
+        "text": "Preparing an occupational health and safety guide and system"
+      },
+      {
+        "kind": "item",
+        "text": "Classification of hazardous areas and process safety"
+      },
+      {
+        "kind": "item",
+        "text": "Solutions for working at heights and installing fall protection systems."
+      },
+      {
+        "kind": "item",
+        "text": "Training and qualification in the areas of occupational safety and health, quality and environment."
+      },
+      {
+        "kind": "item",
+        "text": "Granting quality certificates"
+      },
+      {
+        "kind": "item",
+        "text": "The company has the necessary expertise and partnerships to qualify for the work of obtaining the ISO certificate and training in accordance with international standards and the international ISO organization."
+      },
+      {
+        "kind": "item",
+        "text": "Firefighting and alarm systems solutions"
+      },
+      {
+        "kind": "item",
+        "text": "Design, supervision and installation of firefighting and alarm systems and hydraulic calculations."
+      }
+    ]
+  },
+  {
+    "id": "1020",
+    "locale": "ar",
+    "group": "services",
+    "title": "الخدمات والدراسات البيئية",
+    "url": "https://thth.ly/%d8%ae%d8%af%d9%85%d8%a7%d8%aa%d9%86%d8%a7/%d8%a7%d9%84%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d8%af%d8%b1%d8%a7%d8%b3%d8%a7%d8%aa-%d8%a7%d9%84%d8%a8%d9%8a%d8%a6%d9%8a%d8%a9/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "الخدمات والدراسات والبيئة"
+      },
+      {
+        "kind": "item",
+        "text": "نبذة عن الشركة"
+      },
+      {
+        "kind": "item",
+        "text": "إجراءات السلامة"
+      },
+      {
+        "kind": "item",
+        "text": "اتصل بنا"
+      },
+      {
+        "kind": "heading",
+        "text": "خدمات وحلول شركة تنميات الحياة للدراسات والأعمال البيئية والأثرية للدراسات البيئية"
+      },
+      {
+        "kind": "heading",
+        "text": "تعد شركة تنميات الحياة للدراسات البيئية من الشركات المتخصصة والرائدة فى تقديم الحلول البيئية والهندسية المتكاملة والشركة معتمدة بيت خبرة ومكتب استشارى من وزارة البيئة وحاصلة على موافقة وزارة البيئة وتمتلك معمل قياسات بيئية معتمد وتحليل عينات المياه واختبارات الضغوط والمواسير وصمامات الامان والخراطيم وغيرها واليكم بيان بالاعمال البيئية التى تقوم بها الشركة:"
+      },
+      {
+        "kind": "item",
+        "text": "الاستشارات والخدمات البيئيه :"
+      },
+      {
+        "kind": "item",
+        "text": "دراسات تقييم الاثر البيئى"
+      },
+      {
+        "kind": "item",
+        "text": "القياسات والرصد البيئى ( هواء – مياه- تربه)"
+      },
+      {
+        "kind": "item",
+        "text": "قياسات الهواء الخارجى"
+      },
+      {
+        "kind": "item",
+        "text": "مسح وقياس الغبار والاسبستوس"
+      },
+      {
+        "kind": "item",
+        "text": "اجراء الاختبارات والمسحات المكروبيولوجية"
+      },
+      {
+        "kind": "item",
+        "text": "قياس الصحه المهنيه والتعرض لمؤشرات بيئة العمل"
+      },
+      {
+        "kind": "item",
+        "text": "اعداد ومراجعة السجلات البيئية وسجلات المواد والمخلفات الخطرة"
+      },
+      {
+        "kind": "item",
+        "text": "حلول وتصميم واشراف وتنفيذ محطات معالجة الصرف الصناعى"
+      },
+      {
+        "kind": "item",
+        "text": "تطهير خزانات مياه الشرب"
+      },
+      {
+        "kind": "item",
+        "text": "نمذجة ملوثات الهواء والضوضاء"
+      },
+      {
+        "kind": "item",
+        "text": "التقييم الكمي للمخاطر"
+      },
+      {
+        "kind": "item",
+        "text": "القياسات البيئية وتحليل عينات مياه الشرب والصرف وتحاليل التربة وتشمل:"
+      },
+      {
+        "kind": "item",
+        "text": "الوطأة الحرارية"
+      },
+      {
+        "kind": "item",
+        "text": "الجسيمات المستنشقة"
+      },
+      {
+        "kind": "item",
+        "text": "الجسيمات العالقة"
+      },
+      {
+        "kind": "item",
+        "text": "شدة الاستضاءة"
+      },
+      {
+        "kind": "item",
+        "text": "الاهتزازات"
+      },
+      {
+        "kind": "item",
+        "text": "ابخرة اللحام"
+      },
+      {
+        "kind": "item",
+        "text": "غازات بيئة العمل"
+      },
+      {
+        "kind": "item",
+        "text": "المركبات العضوية المتطايرة"
+      },
+      {
+        "kind": "item",
+        "text": "قياس الغازات فى الاماكن المغلقة"
+      },
+      {
+        "kind": "item",
+        "text": "درجة الحرارة"
+      },
+      {
+        "kind": "item",
+        "text": "اختبارات التربة"
+      },
+      {
+        "kind": "item",
+        "text": "الرطوبة"
+      },
+      {
+        "kind": "item",
+        "text": "تحليل المياه ( الشرب – الصرف الصحى – الصرف الصناعى)"
+      },
+      {
+        "kind": "item",
+        "text": "سرعة واتجاه الهواء"
+      },
+      {
+        "kind": "item",
+        "text": "انبعاثات المداخن ( الاحتراق والصناعية)"
+      },
+      {
+        "kind": "item",
+        "text": "عادم المركبات"
+      },
+      {
+        "kind": "item",
+        "text": "مقاومة الارضى"
+      },
+      {
+        "kind": "item",
+        "text": "التصوير الحرارى للوحات الكهرباء"
+      },
+      {
+        "kind": "item",
+        "text": "المعايرة و الاختبارات والتحقق من الصلاحيه"
+      },
+      {
+        "kind": "item",
+        "text": "معايرة اجهزة القياس (الاطوال – الكتل والموازين- الضغوط – الحرارة – الرطوبة –الغازات- التدفق- المقاومة – التيار- اللزوجة- العزم )"
+      },
+      {
+        "kind": "item",
+        "text": "اختبارات ودراسة التوزيع الحرارى والغرف النظيفة والتحقق من كفاءة المعدات والانظمة"
+      },
+      {
+        "kind": "item",
+        "text": "اصلاح وصيانة اجهزة الضغط والمحابس"
+      },
+      {
+        "kind": "item",
+        "text": "الاستشارات والتدريب ( السلامة والصحه المهنيه والبيئة والجودة)"
+      },
+      {
+        "kind": "item",
+        "text": "استشارات وتأهيل انظمة الجودة"
+      },
+      {
+        "kind": "item",
+        "text": "اعداد دليل ونظام السلامة والصحة المهنية"
+      },
+      {
+        "kind": "item",
+        "text": "تصنيف المناطق الخطرة وسلامة العمليات"
+      },
+      {
+        "kind": "item",
+        "text": "حلول العمل على ارتفاعات وتركيب انظمة الحماية من السقوط."
+      },
+      {
+        "kind": "item",
+        "text": "التدريبات والتأهيل فى مجالات السلامة والصحة المهنيه والجودة والبيئة ."
+      },
+      {
+        "kind": "item",
+        "text": "منح شهادات الجودة"
+      },
+      {
+        "kind": "item",
+        "text": "تمتلك الشركة الخبرات والشراكات اللازمة للتأهل لأعمال الحصول على شهادة الايزو والتدريب طبقا للمواصفات الدولية ومنظمة الايزو العالمية."
+      },
+      {
+        "kind": "item",
+        "text": "حلول انظمة الاطفاء والانذار"
+      },
+      {
+        "kind": "item",
+        "text": "تصميم واشراف وتركيب انظمة الاطفاء والانذار واعمال الحسابات الهيدروليكية."
+      },
+      {
+        "kind": "item",
+        "text": "التوريدات"
+      },
+      {
+        "kind": "item",
+        "text": "توريدات مهمات ومعدات الرفع ومهمات الحماية الشخصية و انظمة الحماية من السقوط واجهزة القياس والمعايرة"
+      }
+    ]
+  },
+  {
+    "id": "4730",
+    "locale": "en",
+    "group": "services",
+    "title": "Quality control",
+    "url": "https://thth.ly/en/services/quality-control/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "Quality control"
+      },
+      {
+        "kind": "item",
+        "text": "About company"
+      },
+      {
+        "kind": "item",
+        "text": "Safety procedures"
+      },
+      {
+        "kind": "item",
+        "text": "Contact Us"
+      },
+      {
+        "kind": "heading",
+        "text": "Tanmiyat Al-Hayat for Environmental and Archaeological Studies and Works is a pioneer in testing, inspection, calibration, auditing, issuing certificates, environment, safety, occupational health and quality, and the company carries out quality control work."
+      }
+    ]
+  },
+  {
+    "id": "1018",
+    "locale": "ar",
+    "group": "services",
+    "title": "ضبط الجودة",
+    "url": "https://thth.ly/%d8%ae%d8%af%d9%85%d8%a7%d8%aa%d9%86%d8%a7/%d8%b6%d8%a8%d8%b7-%d9%88%d8%aa%d9%88%d9%83%d9%8a%d8%af-%d8%a7%d9%84%d8%ac%d9%88%d8%af%d8%a9/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "ضبط الجودة​"
+      },
+      {
+        "kind": "item",
+        "text": "نبذة عن الشركة"
+      },
+      {
+        "kind": "item",
+        "text": "إجراءات السلامة"
+      },
+      {
+        "kind": "item",
+        "text": "اتصل بنا"
+      },
+      {
+        "kind": "heading",
+        "text": "تعد تنميات الحياة للدراسات والأعمال البيئية والأثرية رائدة في الاختبارات والتفتيش والمعايرة والتدقيق واصدار الشهادات والبيئة والسلامة والصحة المهنية والجودة،وتقوم الشركة بأعمال ضبط الجودة."
+      }
+    ]
+  },
+  {
+    "id": "4714",
+    "locale": "en",
+    "group": "services",
+    "title": "Occupational Health and Safety Services",
+    "url": "https://thth.ly/en/services/occupational-health-and-safety-services/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "Occupational Health and Safety Services"
+      },
+      {
+        "kind": "item",
+        "text": "About company"
+      },
+      {
+        "kind": "item",
+        "text": "Safety procedures"
+      },
+      {
+        "kind": "item",
+        "text": "Contact Us"
+      },
+      {
+        "kind": "p",
+        "text": "Tanmiyat Al-Hayat Company for Environmental and Archaeological Studies and Works through a group of partners works to provide occupational safety and health services. Examples of these services include:"
+      },
+      {
+        "kind": "item",
+        "text": "Providing aid and scientific awareness in the field of environment, occupational safety and health."
+      },
+      {
+        "kind": "item",
+        "text": "The work of assessing and analyzing risks and analyzing incidents."
+      },
+      {
+        "kind": "item",
+        "text": "Extinguishing extinguishers."
+      },
+      {
+        "kind": "item",
+        "text": "Training."
+      }
+    ]
+  },
+  {
+    "id": "1016",
+    "locale": "ar",
+    "group": "services",
+    "title": "خدمات ودراسات السلامة والصحة المهنية",
+    "url": "https://thth.ly/%d8%ae%d8%af%d9%85%d8%a7%d8%aa%d9%86%d8%a7/%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d9%88%d8%af%d8%b1%d8%a7%d8%b3%d8%a7%d8%aa-%d8%a7%d9%84%d8%b3%d9%84%d8%a7%d9%85%d8%a9-%d9%88%d8%a7%d9%84%d8%b5%d8%ad%d8%a9-%d8%a7%d9%84%d9%85%d9%87%d9%86%d9%8a%d8%a9/",
+    "blocks": [
+      {
+        "kind": "heading",
+        "text": "خدمات ودراسات السلامة والصحة المهنية"
+      },
+      {
+        "kind": "item",
+        "text": "نبذة عن الشركة"
+      },
+      {
+        "kind": "item",
+        "text": "إجراءات السلامة"
+      },
+      {
+        "kind": "item",
+        "text": "اتصل بنا"
+      },
+      {
+        "kind": "p",
+        "text": "تقوم شركة تنميات الحياة للدراسات والأعمال البيئية والأثرية من خلال مجموعة من الشركاء بالعمل على توفير خدمات السلامة والصحة المهنية ومن أمثلة هذه الخدمات :"
+      },
+      {
+        "kind": "item",
+        "text": "تقديم المعونة والتوعية العلمية في مجال البيئة والسلامة والصحة المهنية."
+      },
+      {
+        "kind": "item",
+        "text": "أعمال تقييم وتحليل المخاطر وتحليل الحوادث"
+      },
+      {
+        "kind": "item",
+        "text": "فحص الطفايات"
+      },
+      {
+        "kind": "item",
+        "text": "التدريب"
+      }
+    ]
+  },
+  {
+    "id": "4573",
+    "locale": "en",
+    "group": "services",
+    "title": "SERVICES",
+    "url": "https://thth.ly/en/services/",
+    "blocks": []
+  },
+  {
+    "id": "1009",
+    "locale": "ar",
+    "group": "services",
+    "title": "خدماتنا",
+    "url": "https://thth.ly/%d8%ae%d8%af%d9%85%d8%a7%d8%aa%d9%86%d8%a7/",
+    "blocks": []
+  },
+  {
+    "id": "592",
+    "locale": "ar",
+    "group": "posts",
+    "title": "الرئيسية",
+    "url": "https://thth.ly/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "+(62) 800-567-8990"
+      },
+      {
+        "kind": "p",
+        "text": "MON – TUE : 09:00 AM – 19:00 PM"
+      },
+      {
+        "kind": "p",
+        "text": "Instagram"
+      },
+      {
+        "kind": "p",
+        "text": "Facebook"
+      },
+      {
+        "kind": "heading",
+        "text": "Our Spa"
+      },
+      {
+        "kind": "heading",
+        "text": "الخدمات التي نقدمها"
+      },
+      {
+        "kind": "heading",
+        "text": "An Incredible Spa Experience"
+      },
+      {
+        "kind": "p",
+        "text": "Duis dictum vestibulum ante vitae ullamcorper. Phasellus ullamcorper odio vitae eleifend ultricies lectus orci congue magna in egestas nulla libero non nisl."
+      },
+      {
+        "kind": "heading",
+        "text": "WaterLava Owner"
+      },
+      {
+        "kind": "heading",
+        "text": "1998"
+      },
+      {
+        "kind": "p",
+        "text": "Duis dictum vestibulum ante vitae ullamcorper. Phasellus ullamcorper odio vitae eleifend ultricies lectus orci congue magna."
+      },
+      {
+        "kind": "heading",
+        "text": "Awards"
+      },
+      {
+        "kind": "p",
+        "text": "The Edge Bali"
+      },
+      {
+        "kind": "p",
+        "text": "The Ritz Calton"
+      },
+      {
+        "kind": "p",
+        "text": "Laggona Cliff"
+      },
+      {
+        "kind": "p",
+        "text": "Global Spa Awards"
+      },
+      {
+        "kind": "p",
+        "text": "Best Resort Spa"
+      },
+      {
+        "kind": "p",
+        "text": "Dive’s Awards"
+      },
+      {
+        "kind": "heading",
+        "text": "Our Specialist"
+      },
+      {
+        "kind": "p",
+        "text": "Face Tratements"
+      },
+      {
+        "kind": "p",
+        "text": "Scalp Massage"
+      },
+      {
+        "kind": "p",
+        "text": "Natural Mask"
+      },
+      {
+        "kind": "p",
+        "text": "+"
+      },
+      {
+        "kind": "p",
+        "text": "EXPERIENCE"
+      },
+      {
+        "kind": "p",
+        "text": "+"
+      },
+      {
+        "kind": "p",
+        "text": "CUSTOMERS"
+      },
+      {
+        "kind": "p",
+        "text": "+"
+      },
+      {
+        "kind": "p",
+        "text": "TREATMENTS"
+      },
+      {
+        "kind": "p",
+        "text": "+"
+      },
+      {
+        "kind": "p",
+        "text": "SPECIALIST"
+      },
+      {
+        "kind": "heading",
+        "text": "Why Choose Us"
+      },
+      {
+        "kind": "heading",
+        "text": "Why Us"
+      },
+      {
+        "kind": "p",
+        "text": "Duis dictum vestibulum ante vitae ullamcorper. Phasellus ullamcorper odio vitae eleifend ultricies lectus orci congue magna in egestas nulla libero non nisla."
+      },
+      {
+        "kind": "heading",
+        "text": "Easy For Book"
+      },
+      {
+        "kind": "p",
+        "text": "Duis dictum vestibulum ante vitae ullamcorper. Phasellus ullamcor odio vitae eleifend."
+      },
+      {
+        "kind": "p",
+        "text": "View Detail"
+      },
+      {
+        "kind": "heading",
+        "text": "Gift Packages"
+      },
+      {
+        "kind": "p",
+        "text": "Duis dictum vestibulum ante vitae ullamcorper. Phasellus ullamcor odio vitae eleifend."
+      },
+      {
+        "kind": "p",
+        "text": "View Detail"
+      },
+      {
+        "kind": "heading",
+        "text": "Natural Aroma Massage"
+      },
+      {
+        "kind": "p",
+        "text": "Duis dictum vestibulum ante vitae ullamcorper. Phasellus ullamcor odio vitae eleifend."
+      },
+      {
+        "kind": "p",
+        "text": "View Detail"
+      },
+      {
+        "kind": "heading",
+        "text": "Essential Salon & Spa"
+      },
+      {
+        "kind": "p",
+        "text": "Duis dictum vestibulum ante vitae ullamcorper. Phasellus ullamcor odio vitae eleifend."
+      },
+      {
+        "kind": "p",
+        "text": "View Detail"
+      },
+      {
+        "kind": "heading",
+        "text": "Professional Team"
+      },
+      {
+        "kind": "heading",
+        "text": "Team"
+      },
+      {
+        "kind": "p",
+        "text": "Duis dictum vestibulum ante vitae ullamcorper. Phasellus ullamcorper odio vitae eleifend ultricies lectus orci congue magna in egestas nulla libero non nisla."
+      },
+      {
+        "kind": "p",
+        "text": "View All"
+      },
+      {
+        "kind": "heading",
+        "text": "Dianne Russell"
+      },
+      {
+        "kind": "p",
+        "text": "FACE SPECIALIST"
+      },
+      {
+        "kind": "heading",
+        "text": "Dianne Russell"
+      },
+      {
+        "kind": "p",
+        "text": "FACE SPECIALIST"
+      },
+      {
+        "kind": "heading",
+        "text": "Dianne Russell"
+      },
+      {
+        "kind": "p",
+        "text": "FACE SPECIALIST"
+      },
+      {
+        "kind": "heading",
+        "text": "Dianne Russell"
+      },
+      {
+        "kind": "p",
+        "text": "FACE SPECIALIST"
+      },
+      {
+        "kind": "heading",
+        "text": "Make An Appointment"
+      },
+      {
+        "kind": "p",
+        "text": "Duis dictum vestibulum ante vitae ullamcorper. Phasellus ullamcorper odio vitae eleifend ultricies lectus orci congue magna in egestas nulla libero non nisla."
+      },
+      {
+        "kind": "p",
+        "text": "Input Invalid"
+      },
+      {
+        "kind": "p",
+        "text": "Input Invalid"
+      },
+      {
+        "kind": "p",
+        "text": "Input Invalid"
+      },
+      {
+        "kind": "p",
+        "text": "Select TherapistDianne RusselEleanor PenaJenny WilsonKathryn MurphyDarrel Esther"
+      },
+      {
+        "kind": "p",
+        "text": "Input Invalid"
+      },
+      {
+        "kind": "p",
+        "text": "Select ServicesRescuse TreatmentScalp MassagePranama StoneNatural MaskBody Scrub"
+      },
+      {
+        "kind": "p",
+        "text": "Input Invalid"
+      },
+      {
+        "kind": "p",
+        "text": "Input Invalid"
+      },
+      {
+        "kind": "p",
+        "text": "Book Now"
+      },
+      {
+        "kind": "heading",
+        "text": "Client Inquiries"
+      },
+      {
+        "kind": "heading",
+        "text": "Faq"
+      },
+      {
+        "kind": "p",
+        "text": "Duis dictum vestibulum ante vitae ullamcorper. Phasellus ullamcorper odio vitae lectus orci congue magna in egestas nulla libero nisla."
+      },
+      {
+        "kind": "p",
+        "text": "View All"
+      },
+      {
+        "kind": "p",
+        "text": "Can I Use The Code If I Don’t Know To Code ?"
+      },
+      {
+        "kind": "p",
+        "text": "Fringilla neque iaculis ut. Suspendisse quis justo nec nisi porta commodo mattis a dui. Praesent sed nunc elit consequat egestas."
+      },
+      {
+        "kind": "p",
+        "text": "Enhance business with new technologies?"
+      },
+      {
+        "kind": "p",
+        "text": "Fringilla neque iaculis ut. Suspendisse quis justo nec nisi porta commodo mattis a dui. Praesent sed nunc elit consequat egestas."
+      },
+      {
+        "kind": "p",
+        "text": "Enhance business with New Technologies ?"
+      },
+      {
+        "kind": "p",
+        "text": "Fringilla neque iaculis ut. Suspendisse quis justo nec nisi porta commodo mattis a dui. Praesent sed nunc elit consequat egestas."
+      },
+      {
+        "kind": "heading",
+        "text": "Subscribe & Get More Information"
+      },
+      {
+        "kind": "p",
+        "text": "Curabitur vehicula tincidunt sapien dolore laudantium."
+      },
+      {
+        "kind": "p",
+        "text": "Input Invalid"
+      },
+      {
+        "kind": "p",
+        "text": "Subscribe"
+      },
+      {
+        "kind": "p",
+        "text": "Duis dictum vestibulum ante vitae ullamcorper. Phasellus ullamcorper odio vitae eleifend ultricies lectus orci congue magna in egestas nulla libero."
+      },
+      {
+        "kind": "heading",
+        "text": "Important Links"
+      },
+      {
+        "kind": "p",
+        "text": "About Us"
+      },
+      {
+        "kind": "p",
+        "text": "Best Services"
+      },
+      {
+        "kind": "p",
+        "text": "Special Pricing"
+      },
+      {
+        "kind": "p",
+        "text": "Spa Promotion"
+      },
+      {
+        "kind": "heading",
+        "text": "Support"
+      },
+      {
+        "kind": "p",
+        "text": "FAQ’s"
+      },
+      {
+        "kind": "p",
+        "text": "Privacy Police"
+      },
+      {
+        "kind": "p",
+        "text": "Term & Conditions"
+      },
+      {
+        "kind": "p",
+        "text": "Track Shipment"
+      },
+      {
+        "kind": "heading",
+        "text": "Contact us"
+      },
+      {
+        "kind": "p",
+        "text": "Address : Legian Kuta ST-19, Bali"
+      },
+      {
+        "kind": "p",
+        "text": "Phone : +62-864-349-1"
+      },
+      {
+        "kind": "p",
+        "text": "Email : waterlava@domain.com"
+      },
+      {
+        "kind": "heading",
+        "text": "Opening Hours"
+      },
+      {
+        "kind": "p",
+        "text": "Monday – Friday :"
+      },
+      {
+        "kind": "p",
+        "text": "Saturday :"
+      },
+      {
+        "kind": "p",
+        "text": "Sunday :"
+      },
+      {
+        "kind": "p",
+        "text": "09.00 AM – 20.00 PM"
+      },
+      {
+        "kind": "p",
+        "text": "09.00 AM – 19.00 PM"
+      },
+      {
+        "kind": "p",
+        "text": "Closed"
+      },
+      {
+        "kind": "p",
+        "text": "Spa & Wellness Template Kit by Jegstudio"
+      },
+      {
+        "kind": "p",
+        "text": "Copyright © 2022. All rights reserved."
+      }
+    ]
+  },
+  {
+    "id": "23",
+    "locale": "ar",
+    "group": "posts",
+    "title": "Donec iaculis gravida nulla",
+    "url": "https://thth.ly/donec-iaculis-gravida-nulla/",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Duis risus. Nullam sit amet magna in magna gravida vehicula. Integer imperdiet lectus quis justo. Etiam ligula pede, sagittis quis, interdum ultricies, scelerisque eu. Etiam bibendum elit eget erat. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Sed elit dui, pellentesque a, faucibus vel, interdum nec, diam. Etiam bibendum elit eget erat. Fusce nibh. Nulla pulvinar eleifend sem. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Praesent id justo in neque elementum ultrices."
+      },
+      {
+        "kind": "p",
+        "text": "Maecenas lorem. In convallis. Suspendisse nisl. Nulla turpis magna, cursus sit amet, suscipit a, interdum id, felis. Donec iaculis gravida nulla. Cras elementum. Duis ante orci, molestie vitae vehicula venenatis, tincidunt ac pede. Curabitur ligula sapien, pulvinar a vestibulum quis, facilisis vel sapien. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Aenean vel massa quis mauris vehicula lacinia. Integer imperdiet lectus quis justo. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos hymenaeos. Integer imperdiet lectus quis justo. Etiam bibendum elit eget erat. Etiam commodo dui eget wisi. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus."
+      },
+      {
+        "kind": "p",
+        "text": "Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos hymenaeos. Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Suspendisse nisl. Donec iaculis gravida nulla. Etiam bibendum elit eget erat. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Maecenas lorem. In dapibus augue non sapien. Mauris elementum mauris vitae tortor. Mauris metus. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat. Aliquam erat volutpat. Suspendisse nisl. Sed convallis magna eu sem. Duis sapien nunc, commodo et, interdum suscipit, sollicitudin et, dolor. Nam quis nulla. Aliquam ante. Maecenas aliquet accumsan leo. Pellentesque pretium lectus id turpis."
+      },
+      {
+        "kind": "p",
+        "text": "Aenean vel massa quis mauris vehicula lacinia. Duis bibendum, lectus ut viverra rhoncus, dolor nunc faucibus libero, eget facilisis enim ipsum id lacus. Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Nam quis nulla. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Nam sed tellus id magna elementum tincidunt. Integer lacinia. Vivamus porttitor turpis ac leo. Pellentesque ipsum. Cras pede libero, dapibus nec, pretium sit amet, tempor quis. Curabitur vitae diam non enim vestibulum interdum. Fusce dui leo, imperdiet in, aliquam sit amet, feugiat eu, orci. Pellentesque arcu. Nullam faucibus mi quis velit. Pellentesque ipsum. Maecenas ipsum velit, consectetuer eu lobortis ut, dictum at dui."
+      },
+      {
+        "kind": "p",
+        "text": "Mauris suscipit, ligula sit amet pharetra semper, nibh ante cursus purus, vel sagittis velit mauris vel metus. Donec iaculis gravida nulla. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. In sem justo, commodo ut, suscipit at, pharetra vitae, orci. Fusce suscipit libero eget elit. Nulla pulvinar eleifend sem. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Mauris tincidunt sem sed arcu. Fusce tellus odio, dapibus id fermentum quis, suscipit id erat. Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. Aenean fermentum risus id tortor. Nunc auctor. Mauris dolor felis, sagittis at, luctus sed, aliquam non, tellus. Fusce wisi. Nullam rhoncus aliquam metus. Maecenas aliquet accumsan leo."
+      }
+    ]
+  },
+  {
+    "id": "20",
+    "locale": "ar",
+    "group": "posts",
+    "title": "Etiam bibendum elit eget erat",
+    "url": "https://thth.ly/etiam-bibendum-elit-eget-erat/",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Duis risus. Nullam sit amet magna in magna gravida vehicula. Integer imperdiet lectus quis justo. Etiam ligula pede, sagittis quis, interdum ultricies, scelerisque eu. Etiam bibendum elit eget erat. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Sed elit dui, pellentesque a, faucibus vel, interdum nec, diam. Etiam bibendum elit eget erat. Fusce nibh. Nulla pulvinar eleifend sem. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Praesent id justo in neque elementum ultrices."
+      },
+      {
+        "kind": "p",
+        "text": "Maecenas lorem. In convallis. Suspendisse nisl. Nulla turpis magna, cursus sit amet, suscipit a, interdum id, felis. Donec iaculis gravida nulla. Cras elementum. Duis ante orci, molestie vitae vehicula venenatis, tincidunt ac pede. Curabitur ligula sapien, pulvinar a vestibulum quis, facilisis vel sapien. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Aenean vel massa quis mauris vehicula lacinia. Integer imperdiet lectus quis justo. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos hymenaeos. Integer imperdiet lectus quis justo. Etiam bibendum elit eget erat. Etiam commodo dui eget wisi. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus."
+      },
+      {
+        "kind": "p",
+        "text": "Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos hymenaeos. Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Suspendisse nisl. Donec iaculis gravida nulla. Etiam bibendum elit eget erat. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Maecenas lorem. In dapibus augue non sapien. Mauris elementum mauris vitae tortor. Mauris metus. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat. Aliquam erat volutpat. Suspendisse nisl. Sed convallis magna eu sem. Duis sapien nunc, commodo et, interdum suscipit, sollicitudin et, dolor. Nam quis nulla. Aliquam ante. Maecenas aliquet accumsan leo. Pellentesque pretium lectus id turpis."
+      },
+      {
+        "kind": "p",
+        "text": "Aenean vel massa quis mauris vehicula lacinia. Duis bibendum, lectus ut viverra rhoncus, dolor nunc faucibus libero, eget facilisis enim ipsum id lacus. Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Nam quis nulla. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Nam sed tellus id magna elementum tincidunt. Integer lacinia. Vivamus porttitor turpis ac leo. Pellentesque ipsum. Cras pede libero, dapibus nec, pretium sit amet, tempor quis. Curabitur vitae diam non enim vestibulum interdum. Fusce dui leo, imperdiet in, aliquam sit amet, feugiat eu, orci. Pellentesque arcu. Nullam faucibus mi quis velit. Pellentesque ipsum. Maecenas ipsum velit, consectetuer eu lobortis ut, dictum at dui."
+      },
+      {
+        "kind": "p",
+        "text": "Mauris suscipit, ligula sit amet pharetra semper, nibh ante cursus purus, vel sagittis velit mauris vel metus. Donec iaculis gravida nulla. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. In sem justo, commodo ut, suscipit at, pharetra vitae, orci. Fusce suscipit libero eget elit. Nulla pulvinar eleifend sem. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Mauris tincidunt sem sed arcu. Fusce tellus odio, dapibus id fermentum quis, suscipit id erat. Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. Aenean fermentum risus id tortor. Nunc auctor. Mauris dolor felis, sagittis at, luctus sed, aliquam non, tellus. Fusce wisi. Nullam rhoncus aliquam metus. Maecenas aliquet accumsan leo."
+      }
+    ]
+  },
+  {
+    "id": "18",
+    "locale": "ar",
+    "group": "posts",
+    "title": "Praesent id justo in neque elementum ultrices",
+    "url": "https://thth.ly/praesent-id-justo-in-neque-elementum-ultrices/",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Duis risus. Nullam sit amet magna in magna gravida vehicula. Integer imperdiet lectus quis justo. Etiam ligula pede, sagittis quis, interdum ultricies, scelerisque eu. Etiam bibendum elit eget erat. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Sed elit dui, pellentesque a, faucibus vel, interdum nec, diam. Etiam bibendum elit eget erat. Fusce nibh. Nulla pulvinar eleifend sem. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Praesent id justo in neque elementum ultrices."
+      },
+      {
+        "kind": "p",
+        "text": "Maecenas lorem. In convallis. Suspendisse nisl. Nulla turpis magna, cursus sit amet, suscipit a, interdum id, felis. Donec iaculis gravida nulla. Cras elementum. Duis ante orci, molestie vitae vehicula venenatis, tincidunt ac pede. Curabitur ligula sapien, pulvinar a vestibulum quis, facilisis vel sapien. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Aenean vel massa quis mauris vehicula lacinia. Integer imperdiet lectus quis justo. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos hymenaeos. Integer imperdiet lectus quis justo. Etiam bibendum elit eget erat. Etiam commodo dui eget wisi. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus."
+      },
+      {
+        "kind": "p",
+        "text": "Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos hymenaeos. Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Suspendisse nisl. Donec iaculis gravida nulla. Etiam bibendum elit eget erat. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Maecenas lorem. In dapibus augue non sapien. Mauris elementum mauris vitae tortor. Mauris metus. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat. Aliquam erat volutpat. Suspendisse nisl. Sed convallis magna eu sem. Duis sapien nunc, commodo et, interdum suscipit, sollicitudin et, dolor. Nam quis nulla. Aliquam ante. Maecenas aliquet accumsan leo. Pellentesque pretium lectus id turpis."
+      },
+      {
+        "kind": "p",
+        "text": "Aenean vel massa quis mauris vehicula lacinia. Duis bibendum, lectus ut viverra rhoncus, dolor nunc faucibus libero, eget facilisis enim ipsum id lacus. Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Nam quis nulla. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Nam sed tellus id magna elementum tincidunt. Integer lacinia. Vivamus porttitor turpis ac leo. Pellentesque ipsum. Cras pede libero, dapibus nec, pretium sit amet, tempor quis. Curabitur vitae diam non enim vestibulum interdum. Fusce dui leo, imperdiet in, aliquam sit amet, feugiat eu, orci. Pellentesque arcu. Nullam faucibus mi quis velit. Pellentesque ipsum. Maecenas ipsum velit, consectetuer eu lobortis ut, dictum at dui."
+      },
+      {
+        "kind": "p",
+        "text": "Mauris suscipit, ligula sit amet pharetra semper, nibh ante cursus purus, vel sagittis velit mauris vel metus. Donec iaculis gravida nulla. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. In sem justo, commodo ut, suscipit at, pharetra vitae, orci. Fusce suscipit libero eget elit. Nulla pulvinar eleifend sem. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Mauris tincidunt sem sed arcu. Fusce tellus odio, dapibus id fermentum quis, suscipit id erat. Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. Aenean fermentum risus id tortor. Nunc auctor. Mauris dolor felis, sagittis at, luctus sed, aliquam non, tellus. Fusce wisi. Nullam rhoncus aliquam metus. Maecenas aliquet accumsan leo."
+      }
+    ]
+  },
+  {
+    "id": "16",
+    "locale": "ar",
+    "group": "posts",
+    "title": "Cum sociis natoque penatibus et magnis",
+    "url": "https://thth.ly/cum-sociis-natoque-penatibus-et-magnis/",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Duis risus. Nullam sit amet magna in magna gravida vehicula. Integer imperdiet lectus quis justo. Etiam ligula pede, sagittis quis, interdum ultricies, scelerisque eu. Etiam bibendum elit eget erat. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Sed elit dui, pellentesque a, faucibus vel, interdum nec, diam. Etiam bibendum elit eget erat. Fusce nibh. Nulla pulvinar eleifend sem. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Praesent id justo in neque elementum ultrices."
+      },
+      {
+        "kind": "p",
+        "text": "Maecenas lorem. In convallis. Suspendisse nisl. Nulla turpis magna, cursus sit amet, suscipit a, interdum id, felis. Donec iaculis gravida nulla. Cras elementum. Duis ante orci, molestie vitae vehicula venenatis, tincidunt ac pede. Curabitur ligula sapien, pulvinar a vestibulum quis, facilisis vel sapien. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Aenean vel massa quis mauris vehicula lacinia. Integer imperdiet lectus quis justo. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos hymenaeos. Integer imperdiet lectus quis justo. Etiam bibendum elit eget erat. Etiam commodo dui eget wisi. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus."
+      },
+      {
+        "kind": "p",
+        "text": "Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos hymenaeos. Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Suspendisse nisl. Donec iaculis gravida nulla. Etiam bibendum elit eget erat. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Maecenas lorem. In dapibus augue non sapien. Mauris elementum mauris vitae tortor. Mauris metus. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat. Aliquam erat volutpat. Suspendisse nisl. Sed convallis magna eu sem. Duis sapien nunc, commodo et, interdum suscipit, sollicitudin et, dolor. Nam quis nulla. Aliquam ante. Maecenas aliquet accumsan leo. Pellentesque pretium lectus id turpis."
+      },
+      {
+        "kind": "p",
+        "text": "Aenean vel massa quis mauris vehicula lacinia. Duis bibendum, lectus ut viverra rhoncus, dolor nunc faucibus libero, eget facilisis enim ipsum id lacus. Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Nam quis nulla. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Nam sed tellus id magna elementum tincidunt. Integer lacinia. Vivamus porttitor turpis ac leo. Pellentesque ipsum. Cras pede libero, dapibus nec, pretium sit amet, tempor quis. Curabitur vitae diam non enim vestibulum interdum. Fusce dui leo, imperdiet in, aliquam sit amet, feugiat eu, orci. Pellentesque arcu. Nullam faucibus mi quis velit. Pellentesque ipsum. Maecenas ipsum velit, consectetuer eu lobortis ut, dictum at dui."
+      },
+      {
+        "kind": "p",
+        "text": "Mauris suscipit, ligula sit amet pharetra semper, nibh ante cursus purus, vel sagittis velit mauris vel metus. Donec iaculis gravida nulla. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. In sem justo, commodo ut, suscipit at, pharetra vitae, orci. Fusce suscipit libero eget elit. Nulla pulvinar eleifend sem. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Mauris tincidunt sem sed arcu. Fusce tellus odio, dapibus id fermentum quis, suscipit id erat. Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. Aenean fermentum risus id tortor. Nunc auctor. Mauris dolor felis, sagittis at, luctus sed, aliquam non, tellus. Fusce wisi. Nullam rhoncus aliquam metus. Maecenas aliquet accumsan leo."
+      }
+    ]
+  },
+  {
+    "id": "14",
+    "locale": "ar",
+    "group": "posts",
+    "title": "Nam sed tellus id magna elementum tincidunt",
+    "url": "https://thth.ly/nam-sed-tellus-id-magna-elementum-tincidunt/",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Duis risus. Nullam sit amet magna in magna gravida vehicula. Integer imperdiet lectus quis justo. Etiam ligula pede, sagittis quis, interdum ultricies, scelerisque eu. Etiam bibendum elit eget erat. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Sed elit dui, pellentesque a, faucibus vel, interdum nec, diam. Etiam bibendum elit eget erat. Fusce nibh. Nulla pulvinar eleifend sem. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Praesent id justo in neque elementum ultrices."
+      },
+      {
+        "kind": "p",
+        "text": "Maecenas lorem. In convallis. Suspendisse nisl. Nulla turpis magna, cursus sit amet, suscipit a, interdum id, felis. Donec iaculis gravida nulla. Cras elementum. Duis ante orci, molestie vitae vehicula venenatis, tincidunt ac pede. Curabitur ligula sapien, pulvinar a vestibulum quis, facilisis vel sapien. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Aenean vel massa quis mauris vehicula lacinia. Integer imperdiet lectus quis justo. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos hymenaeos. Integer imperdiet lectus quis justo. Etiam bibendum elit eget erat. Etiam commodo dui eget wisi. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus."
+      },
+      {
+        "kind": "p",
+        "text": "Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos hymenaeos. Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Suspendisse nisl. Donec iaculis gravida nulla. Etiam bibendum elit eget erat. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Maecenas lorem. In dapibus augue non sapien. Mauris elementum mauris vitae tortor. Mauris metus. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat. Aliquam erat volutpat. Suspendisse nisl. Sed convallis magna eu sem. Duis sapien nunc, commodo et, interdum suscipit, sollicitudin et, dolor. Nam quis nulla. Aliquam ante. Maecenas aliquet accumsan leo. Pellentesque pretium lectus id turpis."
+      },
+      {
+        "kind": "p",
+        "text": "Aenean vel massa quis mauris vehicula lacinia. Duis bibendum, lectus ut viverra rhoncus, dolor nunc faucibus libero, eget facilisis enim ipsum id lacus. Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Nam quis nulla. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Nam sed tellus id magna elementum tincidunt. Integer lacinia. Vivamus porttitor turpis ac leo. Pellentesque ipsum. Cras pede libero, dapibus nec, pretium sit amet, tempor quis. Curabitur vitae diam non enim vestibulum interdum. Fusce dui leo, imperdiet in, aliquam sit amet, feugiat eu, orci. Pellentesque arcu. Nullam faucibus mi quis velit. Pellentesque ipsum. Maecenas ipsum velit, consectetuer eu lobortis ut, dictum at dui."
+      },
+      {
+        "kind": "p",
+        "text": "Mauris suscipit, ligula sit amet pharetra semper, nibh ante cursus purus, vel sagittis velit mauris vel metus. Donec iaculis gravida nulla. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. In sem justo, commodo ut, suscipit at, pharetra vitae, orci. Fusce suscipit libero eget elit. Nulla pulvinar eleifend sem. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Mauris tincidunt sem sed arcu. Fusce tellus odio, dapibus id fermentum quis, suscipit id erat. Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. Aenean fermentum risus id tortor. Nunc auctor. Mauris dolor felis, sagittis at, luctus sed, aliquam non, tellus. Fusce wisi. Nullam rhoncus aliquam metus. Maecenas aliquet accumsan leo."
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "locale": "ar",
+    "group": "posts",
+    "title": "Nulla turpis magna",
+    "url": "https://thth.ly/nulla-turpis-magna/",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Duis risus. Nullam sit amet magna in magna gravida vehicula. Integer imperdiet lectus quis justo. Etiam ligula pede, sagittis quis, interdum ultricies, scelerisque eu. Etiam bibendum elit eget erat. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Sed elit dui, pellentesque a, faucibus vel, interdum nec, diam. Etiam bibendum elit eget erat. Fusce nibh. Nulla pulvinar eleifend sem. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Praesent id justo in neque elementum ultrices."
+      },
+      {
+        "kind": "p",
+        "text": "Maecenas lorem. In convallis. Suspendisse nisl. Nulla turpis magna, cursus sit amet, suscipit a, interdum id, felis. Donec iaculis gravida nulla. Cras elementum. Duis ante orci, molestie vitae vehicula venenatis, tincidunt ac pede. Curabitur ligula sapien, pulvinar a vestibulum quis, facilisis vel sapien. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Aenean vel massa quis mauris vehicula lacinia. Integer imperdiet lectus quis justo. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos hymenaeos. Integer imperdiet lectus quis justo. Etiam bibendum elit eget erat. Etiam commodo dui eget wisi. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus."
+      },
+      {
+        "kind": "p",
+        "text": "Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos hymenaeos. Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Suspendisse nisl. Donec iaculis gravida nulla. Etiam bibendum elit eget erat. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Maecenas lorem. In dapibus augue non sapien. Mauris elementum mauris vitae tortor. Mauris metus. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat. Aliquam erat volutpat. Suspendisse nisl. Sed convallis magna eu sem. Duis sapien nunc, commodo et, interdum suscipit, sollicitudin et, dolor. Nam quis nulla. Aliquam ante. Maecenas aliquet accumsan leo. Pellentesque pretium lectus id turpis."
+      },
+      {
+        "kind": "p",
+        "text": "Aenean vel massa quis mauris vehicula lacinia. Duis bibendum, lectus ut viverra rhoncus, dolor nunc faucibus libero, eget facilisis enim ipsum id lacus. Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Nam quis nulla. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Nam sed tellus id magna elementum tincidunt. Integer lacinia. Vivamus porttitor turpis ac leo. Pellentesque ipsum. Cras pede libero, dapibus nec, pretium sit amet, tempor quis. Curabitur vitae diam non enim vestibulum interdum. Fusce dui leo, imperdiet in, aliquam sit amet, feugiat eu, orci. Pellentesque arcu. Nullam faucibus mi quis velit. Pellentesque ipsum. Maecenas ipsum velit, consectetuer eu lobortis ut, dictum at dui."
+      },
+      {
+        "kind": "p",
+        "text": "Mauris suscipit, ligula sit amet pharetra semper, nibh ante cursus purus, vel sagittis velit mauris vel metus. Donec iaculis gravida nulla. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. In sem justo, commodo ut, suscipit at, pharetra vitae, orci. Fusce suscipit libero eget elit. Nulla pulvinar eleifend sem. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Mauris tincidunt sem sed arcu. Fusce tellus odio, dapibus id fermentum quis, suscipit id erat. Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. Aenean fermentum risus id tortor. Nunc auctor. Mauris dolor felis, sagittis at, luctus sed, aliquam non, tellus. Fusce wisi. Nullam rhoncus aliquam metus. Maecenas aliquet accumsan leo."
+      }
+    ]
+  }
+]
