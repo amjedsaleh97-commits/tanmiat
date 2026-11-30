@@ -2,9 +2,6 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'تنميات الحياة',
-  alternates: {
-    canonical: 'https://thth.ly/ar/',
-  },
 };
 
 export default function Entry() {
